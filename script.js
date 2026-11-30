@@ -77,7 +77,7 @@
     const target = parseFloat(el.dataset.count), suffix = el.dataset.suffix || "", dur = 1500, start = performance.now();
     const isDial = el.classList.contains("dial-num");
     (function step(now) {
-      const p = Math.min((now - start) / dur, 1);
+      const p = Math.max(0, Math.min((now - start) / dur, 1));
       const val = Math.round(target * (1 - Math.pow(1 - p, 3)));
       if (isDial) el.firstChild.nodeValue = val; else el.textContent = val + suffix;
       if (p < 1) requestAnimationFrame(step);

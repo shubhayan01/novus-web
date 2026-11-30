@@ -1,0 +1,4 @@
+# Local SEO research & audit exports — never deploy (would be publicly reachable on Vercel)
+*.csv
+keywords/
+AUTHORITY-KIT.md
