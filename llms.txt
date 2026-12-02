@@ -1,0 +1,43 @@
+# Novus Automation
+
+> Novus Automation builds done-for-you custom AI agents for digital marketing and SEO agencies in the United States and Canada. The agents automate recurring SEO, content and sales workflows so agency teams can scale delivery without adding headcount. Every plan includes setup, onboarding and integration with the client's existing tools.
+
+Novus Automation offers three AI agents, available on month-to-month agency subscription plans starting at $499/mo (Solo, one agent), $699/mo (Duo, two agents) and $899/mo (Cluster, all three agents). A 14-day free trial is available.
+
+- **SAGE** — AI agent for SEO. Automates technical audits, keyword research, competitor analysis, on-page implementation (WordPress), rank tracking and reporting, with verification and rollback via its Proof of Work change history.
+- **NOVA** — AI sales automation agent for agencies.
+- **SCRIBE** — AI content operations agent for agencies.
+
+## Products
+- [SAGE — AI agent for SEO](https://www.itsnovus.com/sage-ai-agent-for-seo): audits, keyword research, on-page fixes, rank tracking and reporting for agencies.
+- [NOVA — AI sales automation](https://www.itsnovus.com/nova): sales pipeline automation for agencies.
+- [SCRIBE — AI content operations](https://www.itsnovus.com/scribe): content production and operations for agencies.
+- [Product overview](https://www.itsnovus.com/products): compare SAGE, NOVA and SCRIBE.
+- [Pricing](https://www.itsnovus.com/pricing): Solo $499/mo, Duo $699/mo, Cluster $899/mo; 14-day free trial.
+
+## Key pages
+- [Home](https://www.itsnovus.com/)
+- [How it works](https://www.itsnovus.com/how-it-works): the done-for-you setup and delivery process.
+- [Use cases](https://www.itsnovus.com/use-cases)
+- [About](https://www.itsnovus.com/about): agents built and tested inside a live marketing agency.
+- [Contact / book a demo](https://www.itsnovus.com/contact)
+
+## Guides and definitions
+- [What is AI SEO?](https://www.itsnovus.com/what-is-ai-seo)
+- [What is marketing automation?](https://www.itsnovus.com/what-is-marketing-automation)
+- [Best AI SEO tools (2026 comparison)](https://www.itsnovus.com/best-ai-seo-tools)
+- [SEO agency for SaaS companies](https://www.itsnovus.com/seo-agency-for-saas)
+- [Marketing automation for agencies](https://www.itsnovus.com/marketing-automation-for-agencies)
+- [AI automation agency services](https://www.itsnovus.com/ai-automation-agency-services)
+
+## Blog
+- [Blog index](https://www.itsnovus.com/blog)
+- [AI agents for SEO](https://www.itsnovus.com/blog/ai-agents-for-seo)
+- [SEO automation guide](https://www.itsnovus.com/blog/seo-automation-guide)
+- [How agencies scale without adding headcount](https://www.itsnovus.com/blog/how-agencies-scale-without-adding-headcount)
+- [Build vs. buy AI agents](https://www.itsnovus.com/blog/build-vs-buy-ai-agents)
+- [Keep brand voice consistent in AI content](https://www.itsnovus.com/blog/keep-brand-voice-consistent-ai-content)
+
+## Contact
+- Phone: +1-416-700-4969
+- Demo requests: https://www.itsnovus.com/contact
