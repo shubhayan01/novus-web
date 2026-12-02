@@ -10,11 +10,11 @@
 <meta name="description" content="SAGE is an AI agent for SEO agencies that automates SEO, audits websites, researches keywords, performs on-page fixes and verifies changes using real data." />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#0b0b0f" />
-<link rel="canonical" href="https://www.itsnovus.com/sage" />
+<link rel="canonical" href="https://www.itsnovus.com/sage-ai-agent-for-seo" />
 <meta property="og:title" content="SAGE: AI SEO Agent for Agencies | Novus Automation" />
 <meta property="og:description" content="SAGE is an AI agent for SEO agencies that automates audits, keyword research, on-page fixes and verifies changes using real data." />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.itsnovus.com/sage" />
+<meta property="og:url" content="https://www.itsnovus.com/sage-ai-agent-for-seo" />
 <meta property="og:site_name" content="Novus Automation" />
 <meta property="og:image" content="https://www.itsnovus.com/assets/head.png" />
 <meta property="og:image:alt" content="SAGE — AI agent for SEO by Novus Automation" />
@@ -30,34 +30,47 @@
 <style>
 /* page-scoped helpers — built from existing design tokens, no global style change */
 .head-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
-.head-note{max-width:640px;margin:22px auto 0;color:#9a9aa5;font-size:13.5px;line-height:1.6}
+.head-note{display:inline-flex;flex-wrap:wrap;gap:10px 14px;justify-content:center;max-width:720px;margin:26px auto 0}
+.head-note span{font-size:12.5px;font-weight:600;letter-spacing:.3px;color:#cbc4ff;background:rgba(99,86,200,.12);border:1px solid rgba(150,130,255,.25);padding:7px 14px;border-radius:30px}
 .cap-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-@media(max-width:860px){.cap-list{grid-template-columns:1fr}}
-.cap-card{border:1px solid var(--line);background:#070708;border-radius:16px;padding:30px}
-.cap-card h3{font-size:19px;font-weight:600;margin-bottom:12px;color:#fff}
-.cap-card p{font-size:15px;color:#b4b4c0;line-height:1.65;margin-bottom:12px}
+.cap-card{border:1px solid var(--line);background:#070708;border-radius:18px;padding:32px;transition:.3s}
+.cap-card:hover{border-color:rgba(150,130,255,.4);transform:translateY(-5px)}
+.cap-card h3{font-size:19px;font-weight:600;margin:16px 0 12px;color:#fff;letter-spacing:-.2px}
+.cap-card p{font-size:14.5px;color:#b4b4c0;line-height:1.65;margin-bottom:12px}
 .cap-card p:last-child{margin-bottom:0}
+.proof-grid.pow3{grid-template-columns:repeat(3,1fr)}
+.proof-card .pc-num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700;font-size:16px;color:#fff;margin-bottom:18px}
+.proof-card p.pc-sub{color:#aba9bd;margin-top:10px}
+.feat-grid.cols-2{grid-template-columns:repeat(2,1fr)}
 .steps.steps-5{grid-template-columns:repeat(5,1fr)}
-@media(max-width:980px){.steps.steps-5{grid-template-columns:1fr}}
-.int-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--line);background:#070708;border-radius:40px;font-size:14px;font-weight:600;color:#d7d7e0;transition:.25s}
+.steps.steps-5 .step{padding:28px 22px}
+.steps.steps-5 .step h3{font-size:15.5px;line-height:1.4}
+.prod-integrations{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.int-pill{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid var(--line);background:#0b0b0f;border-radius:40px;font-size:14px;font-weight:600;color:#d7d7e0;transition:.25s}
 .int-pill:hover{border-color:rgba(150,130,255,.4);transform:translateY(-2px)}
 .int-pill span{width:7px;height:7px;border-radius:50%;background:#8f82f0;flex:none}
-.fit-list{list-style:none;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px}
-@media(max-width:700px){.fit-list{grid-template-columns:1fr}}
-.fit-list li{position:relative;padding-left:30px;color:#c9c9d4;font-size:15.5px;line-height:1.55}
-.fit-list li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:rgba(99,86,200,.18);border:1px solid rgba(150,130,255,.5)}
-.fit-list li::after{content:"";position:absolute;left:6px;top:8px;width:6px;height:3px;border-left:2px solid #b2abfb;border-bottom:2px solid #b2abfb;transform:rotate(-45deg)}
-.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:10px}
+.fit-list{list-style:none;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 30px}
+.fit-list li{position:relative;padding-left:32px;color:#d4d4de;font-size:15.5px;line-height:1.55}
+.fit-list li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(99,86,200,.2);border:1px solid rgba(150,130,255,.55)}
+.fit-list li::after{content:"";position:absolute;left:6px;top:7px;width:7px;height:4px;border-left:2px solid #b2abfb;border-bottom:2px solid #b2abfb;transform:rotate(-45deg)}
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;margin-top:10px}
 .cmp{width:100%;border-collapse:collapse;min-width:600px;font-size:14.5px}
-.cmp th,.cmp td{text-align:left;padding:17px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
-.cmp thead th{font-size:13px;letter-spacing:.3px;text-transform:uppercase;background:#070708;color:#fff}
+.cmp th,.cmp td{text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.cmp thead th{font-size:12.5px;letter-spacing:.4px;text-transform:uppercase;background:#0b0b0f;color:#9a9aa5}
 .cmp thead th:last-child{color:#cbc4ff}
 .cmp td:first-child{color:#b4b4c0}
-.cmp td:last-child{color:#eceaf5;font-weight:500;background:rgba(99,86,200,.07)}
-.cmp tr:last-child td{border-bottom:0}
-.pow-lead{color:#b4b4c0;font-size:15.5px;line-height:1.7;max-width:760px;margin:0 auto 46px;text-align:center}
-.pow-note{color:#9a9aa5;font-size:14px;line-height:1.6;max-width:760px;margin:26px auto 0;text-align:center}
-.sec-lead{color:#b4b4c0;font-size:15.5px;line-height:1.7;max-width:760px;margin:0 auto 46px;text-align:center}
+.cmp td:last-child{color:#eceaf5;font-weight:500;background:rgba(99,86,200,.08)}
+.cmp tbody tr:last-child td{border-bottom:0}
+.cmp td:last-child::before{content:"✓ ";color:#8f82f0;font-weight:700}
+.sec-lead{color:#c6c6d2;font-size:16.5px;line-height:1.7;max-width:720px;margin:0 auto 52px;text-align:center}
+.pow-note{color:#9a9aa5;font-size:14px;line-height:1.6;max-width:720px;margin:30px auto 0;text-align:center}
+@media(max-width:980px){.steps.steps-5{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){
+  .cap-list{grid-template-columns:1fr}
+  .proof-grid.pow3{grid-template-columns:1fr}
+  .feat-grid.cols-2{grid-template-columns:1fr}
+}
+@media(max-width:700px){.fit-list{grid-template-columns:1fr}.steps.steps-5{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -122,7 +135,7 @@
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.itsnovus.com/" },
         { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.itsnovus.com/products" },
-        { "@type": "ListItem", "position": 3, "name": "SAGE", "item": "https://www.itsnovus.com/sage" }
+        { "@type": "ListItem", "position": 3, "name": "AI Agent for SEO", "item": "https://www.itsnovus.com/sage-ai-agent-for-seo" }
       ]
     },
     {
@@ -254,7 +267,7 @@
       <li class="has-drop">
         <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Products<svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="nav-drop" role="menu">
-          <a href="/sage" role="menuitem"><b>SAGE</b><span>AI SEO research agent</span></a>
+          <a href="/sage-ai-agent-for-seo" role="menuitem"><b>SAGE</b><span>AI agent for SEO</span></a>
           <a href="/nova" role="menuitem"><b>NOVA</b><span>AI sales automation agent</span></a>
           <a href="/scribe" role="menuitem"><b>SCRIBE</b><span>AI content operations agent</span></a>
         </div>
@@ -307,7 +320,7 @@
 <section class="page-head" aria-label="Meet SAGE">
   <div class="container">
     <nav class="crumb" aria-label="Breadcrumb">
-      <a href="/">Home</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/products">Products</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">SAGE</span>
+      <a href="/">Home</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/products">Products</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">AI Agent for SEO</span>
     </nav>
     <p class="eyebrow center">Meet SAGE</p>
     <h1 class="big-head">An AI Agent for SEO Built Around the Way Your Agency Works</h1>
@@ -317,20 +330,30 @@
       <a href="/pricing" class="btn btn-light">Start Your 14-Day Free Trial</a>
       <a href="/contact" class="btn btn-dark">Book a Demo</a>
     </div>
-    <p class="head-note">Built inside a live agency. Configurable workflows. Real tool data. Verifiable website changes.</p>
+    <p class="head-note">
+      <span>Built inside a live agency</span>
+      <span>Configurable workflows</span>
+      <span>Real tool data</span>
+      <span>Verifiable website changes</span>
+    </p>
   </div>
 </section>
 
 <!-- ================= PROBLEM ================= -->
 <section class="section" style="background:#000">
-  <div class="container center-head">
-    <h2 class="big-head reveal-blur">SEO Work Shouldn't Mean Repeating the Same Processes for Every Client</h2>
-  </div>
-  <div class="container" style="max-width:820px">
-    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">Managing SEO for multiple clients means your team has to repeatedly crawl websites, identify technical issues, research keywords, review competitors, prepare recommendations, implement changes, monitor rankings and report performance.</p>
-    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">Although these tasks follow repeatable processes, collecting data, switching between tools and documenting changes consumes valuable specialist time. As your client portfolio grows, so does the operational workload.</p>
-    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">SAGE helps reduce that repetitive workload by turning your agency's SEO processes into configurable workflows that an AI agent can execute.</p>
-    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75">Instead of starting each task from scratch, your team can give SAGE a command and let it handle the defined steps.</p>
+  <div class="container prod-grid">
+    <div class="prod-copy reveal-left">
+      <p class="eyebrow">The problem</p>
+      <p class="prod-lead"><b>SEO work shouldn't mean repeating the same processes for every client.</b></p>
+      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">Managing SEO for multiple clients means your team has to repeatedly crawl websites, identify technical issues, research keywords, review competitors, prepare recommendations, implement changes, monitor rankings and report performance.</p>
+      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">Although these tasks follow repeatable processes, collecting data, switching between tools and documenting changes consumes valuable specialist time. As your client portfolio grows, so does the operational workload.</p>
+      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">SAGE helps reduce that repetitive workload by turning your agency's SEO processes into configurable workflows that an AI agent can execute.</p>
+      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7">Instead of starting each task from scratch, your team can give SAGE a command and let it handle the defined steps.</p>
+    </div>
+    <div class="prod-media media-sage reveal-right" aria-hidden="true">
+      <span class="media-glyph">S</span>
+      <span class="media-label">SEO automation</span>
+    </div>
   </div>
 </section>
 
@@ -342,22 +365,26 @@
   </div>
   <div class="container cap-list">
     <article class="cap-card reveal-up">
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 3-4 3 2 4-6"/></svg></span>
       <h3>Technical SEO audits</h3>
       <p>SAGE crawls websites and identifies issues such as broken links, redirect chains, missing or duplicate title tags and meta descriptions, missing H1 headings and image alt text, thin and duplicate content, orphan pages, etc.</p>
       <p>It can also run Google Lighthouse and PageSpeed checks to assess performance, accessibility and Core Web Vitals.</p>
     </article>
     <article class="cap-card reveal-up">
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
       <h3>AI keyword research and competitor analysis</h3>
       <p>SAGE can help your team discover keyword ideas through Google Autocomplete, research search results using a configured SERP data source, analyze competitor keyword opportunities, identify content opportunities and prepare SEO content briefs, detect keyword cannibalization across website pages, and organize research into actionable recommendations.</p>
       <p>Instead of collecting information from multiple sources and manually piecing together a report, your team can run a defined research workflow through SAGE.</p>
     </article>
     <article class="cap-card reveal-up">
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h6"/></svg></span>
       <h3>On-page SEO recommendations and implementation</h3>
       <p>SAGE identifies opportunities and produces prioritized recommendations. For supported WordPress websites, it can implement changes such as adding and updating internal links, implementing JSON-LD structured data, and updating title tags and meta descriptions.</p>
       <p>Website changes use a dry-run-first approach. Your team can review the proposed changes before explicitly applying them.</p>
       <p>Custom-coded websites can also be connected through the required API integrations, depending on the site's architecture and available access.</p>
     </article>
     <article class="cap-card reveal-up">
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-8"/></svg></span>
       <h3>Rank tracking and SEO performance reporting</h3>
       <p>SAGE can track Google keyword positions and organize them into top 3, top 10, top 30 and not found. It also flags keywords ranking between positions 4 and 15 as striking-distance opportunities that may deserve further attention.</p>
       <p>You can connect Google Search Console and Google Analytics 4 to bring performance data into your reporting workflows. SAGE can prepare comparisons between current and previous periods, covering available metrics such as clicks and impressions, click-through rate (CTR), average search position, conversions and revenue (where tracking data is available).</p>
@@ -373,12 +400,30 @@
     <h2 class="big-head reveal-blur">Know What Changed, Whether It Stayed Changed and What Happened Next</h2>
   </div>
   <div class="container">
-    <p class="pow-lead">Making SEO changes is only one part of delivering SEO services.<br />Your agency also needs to know whether those changes were successfully implemented, whether they remain live and what happened to the relevant search performance signals afterward.<br />SAGE's Proof of Work change log brings these steps together.</p>
+    <p class="sec-lead">Making SEO changes is only one part of delivering SEO services. Your agency also needs to know whether those changes were successfully implemented, whether they remain live and what happened to the relevant search performance signals afterward. SAGE's Proof of Work change log brings these steps together.</p>
   </div>
-  <div class="container steps">
-    <div class="step reveal-up"><span class="step-n">1</span><h3>Verify — Check that the change is live</h3><p>After SAGE makes a supported website change, it re-fetches the affected page and checks whether the change remains in place.</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">This helps your team distinguish between a recommendation, an attempted implementation and a change that is actually present on the website.</p></div>
-    <div class="step reveal-up"><span class="step-n">2</span><h3>Measure impact — Review performance signals</h3><p>SAGE compares available Search Console data for changed pages before and after implementation.</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">It also compares those pages against untouched pages used as a control, helping your team interpret whether the observed changes are meaningful.</p></div>
-    <div class="step reveal-up"><span class="step-n">3</span><h3>Roll back — Reverse SAGE's changes</h3><p>Need to undo an implementation?</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">SAGE can reverse the changes it originally made. Its rollback process is designed to avoid overwriting subsequent human edits or applying a rollback to the wrong website version.</p></div>
+  <div class="container proof-grid pow3">
+    <article class="proof-card reveal-up">
+      <span class="pc-num">1</span>
+      <span class="proof-tag">Verify</span>
+      <h3>Check that the change is live</h3>
+      <p>After SAGE makes a supported website change, it re-fetches the affected page and checks whether the change remains in place.</p>
+      <p class="pc-sub">This helps your team distinguish between a recommendation, an attempted implementation and a change that is actually present on the website.</p>
+    </article>
+    <article class="proof-card reveal-up">
+      <span class="pc-num">2</span>
+      <span class="proof-tag">Measure impact</span>
+      <h3>Review performance signals</h3>
+      <p>SAGE compares available Search Console data for changed pages before and after implementation.</p>
+      <p class="pc-sub">It also compares those pages against untouched pages used as a control, helping your team interpret whether the observed changes are meaningful.</p>
+    </article>
+    <article class="proof-card reveal-up">
+      <span class="pc-num">3</span>
+      <span class="proof-tag">Roll back</span>
+      <h3>Reverse SAGE's changes</h3>
+      <p>Need to undo an implementation?</p>
+      <p class="pc-sub">SAGE can reverse the changes it originally made. Its rollback process is designed to avoid overwriting subsequent human edits or applying a rollback to the wrong website version.</p>
+    </article>
   </div>
   <p class="pow-note">The change history gives your agency a more transparent way to review implementation and subsequent performance signals.</p>
 </section>
@@ -401,11 +446,9 @@
 <section class="section" style="background:#000">
   <div class="container center-head">
     <h2 class="big-head reveal-blur">Your Agency's SEO Processes. Configured into SAGE.</h2>
+    <p class="sec-lead" style="margin-bottom:0">Every SEO agency has its own way of working. But a general-purpose AI assistant doesn't know how your agency wants these tasks performed. SAGE can be configured around your agency's processes.</p>
   </div>
-  <div class="container">
-    <p class="sec-lead">Every SEO agency has its own way of working. But a general-purpose AI assistant doesn't know how your agency wants these tasks performed.<br />SAGE can be configured around your agency's processes.</p>
-  </div>
-  <div class="container feat-grid">
+  <div class="container feat-grid cols-2">
     <article class="feat-card reveal-up">
       <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
       <h3>Agency-level workflows</h3>
@@ -431,21 +474,26 @@
 
 <!-- ================= INTEGRATIONS ================= -->
 <section class="section" style="background:#000">
-  <div class="container center-head">
-    <h2 class="big-head reveal-blur">Connect SAGE to Your Existing SEO Tools</h2>
-  </div>
-  <div class="container" style="max-width:820px">
-    <p class="sec-lead" style="margin-bottom:30px">SAGE works with connected data sources and services to perform its SEO workflows.</p>
-    <div class="prod-integrations" style="justify-content:center">
-      <span class="int-pill"><span></span>Google Search Console</span>
-      <span class="int-pill"><span></span>Google Analytics 4</span>
-      <span class="int-pill"><span></span>Google PageSpeed / Lighthouse</span>
-      <span class="int-pill"><span></span>Google Autocomplete</span>
-      <span class="int-pill"><span></span>Tavily</span>
-      <span class="int-pill"><span></span>SerpAPI / DataForSEO</span>
-      <span class="int-pill"><span></span>Browser-based Google search</span>
-      <span class="int-pill"><span></span>WordPress</span>
-      <span class="int-pill"><span></span>SEOptimer</span>
+  <div class="container prod-grid">
+    <div class="prod-copy reveal-left">
+      <p class="eyebrow">Integrations</p>
+      <p class="prod-lead"><b>Connect SAGE to Your Existing SEO Tools</b></p>
+      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:24px">SAGE works with connected data sources and services to perform its SEO workflows.</p>
+      <div class="prod-integrations">
+        <span class="int-pill"><span></span>Google Search Console</span>
+        <span class="int-pill"><span></span>Google Analytics 4</span>
+        <span class="int-pill"><span></span>Google PageSpeed / Lighthouse</span>
+        <span class="int-pill"><span></span>Google Autocomplete</span>
+        <span class="int-pill"><span></span>Tavily</span>
+        <span class="int-pill"><span></span>SerpAPI / DataForSEO</span>
+        <span class="int-pill"><span></span>Browser-based Google search</span>
+        <span class="int-pill"><span></span>WordPress</span>
+        <span class="int-pill"><span></span>SEOptimer</span>
+      </div>
+    </div>
+    <div class="prod-media media-sage reveal-right" aria-hidden="true">
+      <span class="media-glyph">&#8644;</span>
+      <span class="media-label">Connected tools</span>
     </div>
   </div>
 </section>
@@ -454,10 +502,9 @@
 <section class="section" style="background:#000">
   <div class="container center-head">
     <h2 class="big-head reveal-blur">Built for Digital Marketing &amp; SEO Agencies With Recurring Client Work</h2>
+    <p class="sec-lead" style="margin-bottom:0">SAGE is best suited to digital marketing and SEO agencies managing multiple websites and recurring SEO operations. It is a good fit for teams that:</p>
   </div>
-  <div class="container" style="max-width:860px">
-    <p class="sec-lead" style="margin-bottom:10px">SAGE is best suited to digital marketing and SEO agencies managing multiple websites and recurring SEO operations.</p>
-    <p style="color:#c9c9d4;font-size:16px;line-height:1.7;text-align:center;margin-bottom:8px">It is a good fit for teams that:</p>
+  <div class="container" style="max-width:900px">
     <div class="key-box">
       <ul class="fit-list">
         <li>Perform technical and on-page audits regularly.</li>
@@ -475,10 +522,9 @@
 <section class="section" style="background:#000">
   <div class="container center-head">
     <h2 class="big-head reveal-blur">SAGE vs. a General-Purpose AI Assistant</h2>
+    <p class="sec-lead" style="margin-bottom:0">ChatGPT and Claude can help with keyword research, SEO audits, recommendations and reporting. But they rely on you to provide the data, connect the tools and guide every step. SAGE brings everything together in one purpose-built system, turning AI capabilities into complete SEO workflows that can research, analyse, execute and track results.</p>
   </div>
-  <div class="container" style="max-width:900px">
-    <p class="sec-lead" style="margin-bottom:12px">ChatGPT and Claude can help with keyword research, SEO audits, recommendations and reporting. But they rely on you to provide the data, connect the tools and guide every step.</p>
-    <p class="sec-lead" style="margin-bottom:26px">SAGE brings everything together in one purpose-built system, turning AI capabilities into complete SEO workflows that can research, analyse, execute and track results.</p>
+  <div class="container" style="max-width:940px">
     <div class="cmp-wrap">
       <table class="cmp">
         <thead>
@@ -501,8 +547,7 @@
 <section class="cta" aria-label="Call to action">
   <div class="container cta-inner">
     <h2 class="cta-head reveal-blur">Ready to Put Your SEO Workflows on Autopilot?</h2>
-    <p class="cta-sub reveal-up">Stop spending specialist time on repetitive SEO tasks. Let SAGE handle recurring workflows while your team focuses on strategy, clients and growth.</p>
-    <p class="cta-sub reveal-up" style="margin-top:-6px"><strong>Try SAGE for 14 Days.</strong></p>
+    <p class="cta-sub reveal-up">Stop spending specialist time on repetitive SEO tasks. Let SAGE handle recurring workflows while your team focuses on strategy, clients and growth. <strong>Try SAGE for 14 Days.</strong></p>
     <div class="head-cta" style="justify-content:center">
       <a href="/pricing" class="btn btn-dark btn-lg reveal-up">Start Your Free Trial</a>
       <a href="/contact" class="btn btn-dark btn-lg reveal-up">Book a Demo</a>
@@ -593,7 +638,7 @@
       <li><a href="/pricing">Pricing</a></li>
     </ul>
     <ul class="footer-col">
-      <li><a href="/sage">SAGE</a></li>
+      <li><a href="/sage-ai-agent-for-seo">SAGE</a></li>
       <li><a href="/nova">NOVA</a></li>
       <li><a href="/scribe">SCRIBE</a></li>
       <li><a href="/pricing">Pricing</a></li>
