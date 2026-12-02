@@ -6,51 +6,77 @@
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KL7WZSXZ');</script>
 <!-- End Google Tag Manager -->
-<title>SAGE — AI SEO Research Agent for Marketing Agencies | Novus Automation</title>
-<meta name="description" content="SAGE is an AI SEO agent that automates keyword research, site audits, content briefs, rank tracking and reporting — pulling Google Search Console and GA4 into one client-ready view." />
+<title>SAGE: AI SEO Agent for Agencies | Novus Automation</title>
+<meta name="description" content="SAGE is an AI agent for SEO agencies that automates SEO, audits websites, researches keywords, performs on-page fixes and verifies changes using real data." />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#0b0b0f" />
 <link rel="canonical" href="https://www.itsnovus.com/sage" />
-<meta property="og:title" content="SAGE — AI SEO Research Agent for Agencies" />
-<meta property="og:description" content="Automate keyword research, site audits, content briefs, rank tracking and client-ready SEO proposals with SAGE." />
+<meta property="og:title" content="SAGE: AI SEO Agent for Agencies | Novus Automation" />
+<meta property="og:description" content="SAGE is an AI agent for SEO agencies that automates audits, keyword research, on-page fixes and verifies changes using real data." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.itsnovus.com/sage" />
 <meta property="og:site_name" content="Novus Automation" />
 <meta property="og:image" content="https://www.itsnovus.com/assets/head.png" />
-<meta property="og:image:alt" content="SAGE — AI SEO research agent by Novus Automation" />
+<meta property="og:image:alt" content="SAGE — AI agent for SEO by Novus Automation" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SAGE — AI SEO Research Agent for Agencies" />
-<meta name="twitter:description" content="Automate keyword research, site audits, content briefs, rank tracking and client-ready SEO proposals with SAGE." />
+<meta name="twitter:title" content="SAGE: AI SEO Agent for Agencies | Novus Automation" />
+<meta name="twitter:description" content="An AI agent for SEO agencies that automates audits, keyword research, on-page fixes and verifies changes using real data." />
 <meta name="twitter:image" content="https://www.itsnovus.com/assets/head.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Spectral:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/styles.css" />
 <link rel="icon" type="image/png" href="/assets/logo_dark.png" />
+<style>
+/* page-scoped helpers — built from existing design tokens, no global style change */
+.head-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.head-note{max-width:640px;margin:22px auto 0;color:#9a9aa5;font-size:13.5px;line-height:1.6}
+.cap-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media(max-width:860px){.cap-list{grid-template-columns:1fr}}
+.cap-card{border:1px solid var(--line);background:#070708;border-radius:16px;padding:30px}
+.cap-card h3{font-size:19px;font-weight:600;margin-bottom:12px;color:#fff}
+.cap-card p{font-size:15px;color:#b4b4c0;line-height:1.65;margin-bottom:12px}
+.cap-card p:last-child{margin-bottom:0}
+.steps.steps-5{grid-template-columns:repeat(5,1fr)}
+@media(max-width:980px){.steps.steps-5{grid-template-columns:1fr}}
+.int-pill{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--line);background:#070708;border-radius:40px;font-size:14px;font-weight:600;color:#d7d7e0;transition:.25s}
+.int-pill:hover{border-color:rgba(150,130,255,.4);transform:translateY(-2px)}
+.int-pill span{width:7px;height:7px;border-radius:50%;background:#8f82f0;flex:none}
+.fit-list{list-style:none;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px}
+@media(max-width:700px){.fit-list{grid-template-columns:1fr}}
+.fit-list li{position:relative;padding-left:30px;color:#c9c9d4;font-size:15.5px;line-height:1.55}
+.fit-list li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:rgba(99,86,200,.18);border:1px solid rgba(150,130,255,.5)}
+.fit-list li::after{content:"";position:absolute;left:6px;top:8px;width:6px;height:3px;border-left:2px solid #b2abfb;border-bottom:2px solid #b2abfb;transform:rotate(-45deg)}
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:10px}
+.cmp{width:100%;border-collapse:collapse;min-width:600px;font-size:14.5px}
+.cmp th,.cmp td{text-align:left;padding:17px 22px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.cmp thead th{font-size:13px;letter-spacing:.3px;text-transform:uppercase;background:#070708;color:#fff}
+.cmp thead th:last-child{color:#cbc4ff}
+.cmp td:first-child{color:#b4b4c0}
+.cmp td:last-child{color:#eceaf5;font-weight:500;background:rgba(99,86,200,.07)}
+.cmp tr:last-child td{border-bottom:0}
+.pow-lead{color:#b4b4c0;font-size:15.5px;line-height:1.7;max-width:760px;margin:0 auto 46px;text-align:center}
+.pow-note{color:#9a9aa5;font-size:14px;line-height:1.6;max-width:760px;margin:26px auto 0;text-align:center}
+.sec-lead{color:#b4b4c0;font-size:15.5px;line-height:1.7;max-width:760px;margin:0 auto 46px;text-align:center}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Service",
-      "name": "SAGE — AI SEO Research Agent",
-      "serviceType": "SEO research and intelligence automation",
+      "name": "SAGE — AI Agent for SEO",
+      "serviceType": "SEO automation for agencies",
       "provider": {
         "@type": "Organization",
         "name": "Novus Automation",
         "url": "https://www.itsnovus.com"
       },
       "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United States"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        }
+        { "@type": "Country", "name": "United States" },
+        { "@type": "Country", "name": "Canada" }
       ],
-      "description": "SAGE is an AI SEO research agent that runs keyword research, site audits, content briefs, AI Overview gap analysis, rank tracking and cannibalization checks, and pulls Google Search Console and GA4 into one view with client-ready PDF proposals.",
+      "description": "SAGE is an AI agent for SEO agencies that automates technical audits, keyword research, competitor analysis, on-page implementation, rank tracking and reporting, and verifies that website changes stay live using real tool data.",
       "offers": {
         "@type": "Offer",
         "price": "499",
@@ -67,11 +93,11 @@
     },
     {
       "@type": "SoftwareApplication",
-      "name": "SAGE — AI SEO Research Agent",
+      "name": "SAGE — AI Agent for SEO",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "SEO",
       "operatingSystem": "Web",
-      "description": "SAGE automates keyword research, site audits, content briefs, AI Overview gap analysis, rank tracking and cannibalization checks, and unifies Google Search Console and GA4 into client-ready PDF proposals.",
+      "description": "SAGE is a configurable AI SEO agent for digital marketing and SEO agencies that automates audits, keyword research, on-page implementation, rank tracking and reporting, with verification and rollback through its Proof of Work change history.",
       "provider": {
         "@type": "Organization",
         "name": "Novus Automation",
@@ -94,24 +120,9 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.itsnovus.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Products",
-          "item": "https://www.itsnovus.com/products"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "SAGE",
-          "item": "https://www.itsnovus.com/sage"
-        }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.itsnovus.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.itsnovus.com/products" },
+        { "@type": "ListItem", "position": 3, "name": "SAGE", "item": "https://www.itsnovus.com/sage" }
       ]
     },
     {
@@ -119,34 +130,90 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is SAGE?",
+          "name": "What is an AI agent for SEO?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SAGE is an AI SEO research agent built by Novus Automation for marketing agencies. It automates keyword research, site audits, content briefs, AI Overview gap analysis, rank tracking and cannibalization checks, then unifies Google Search Console and GA4 and generates client-ready SEO proposals as PDF."
+            "text": "An AI agent for SEO is a software agent designed to carry out SEO-related tasks through connected tools, data sources and defined workflows. It can research keywords, audit websites, identify optimization opportunities, implement supported changes and report on performance. SAGE by Novus Automation is a configurable AI agent for digital marketing and SEO agencies that focuses on on-page SEO execution, research, reporting and implementation verification."
           }
         },
         {
           "@type": "Question",
-          "name": "What can SAGE automate?",
+          "name": "What SEO tasks can SAGE automate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Keyword and SERP research, technical site audits, content briefs and gap analysis, rank tracking, cannibalization checks, and unified GSC + GA4 reporting with exportable client proposals."
+            "text": "SAGE can automate technical website audits, keyword research, SERP and competitor analysis, content briefs, keyword cannibalization checks, internal linking recommendations, rank tracking, Search Console and GA4 reporting, and supported WordPress on-page changes. It also provides verification, impact analysis and rollback through its Proof of Work change history."
           }
         },
         {
           "@type": "Question",
-          "name": "Which tools does SAGE integrate with?",
+          "name": "Can SAGE make changes directly to my website?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SAGE connects with Google Search Console and GA4 out of the box. Tell us the rest of your stack and we confirm the integration before you commit."
+            "text": "Yes. SAGE can do specific on-page changes to connected WordPress websites, including internal links, JSON-LD structured data, title tags and meta descriptions. It uses a dry-run-first approach, allowing your team to review proposed changes before explicitly applying them. Custom-coded websites require the relevant API integration."
           }
         },
         {
           "@type": "Question",
-          "name": "Can SAGE handle multiple clients?",
+          "name": "Can SAGE generate SEO reports for clients?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. SAGE is designed for agencies running SEO across many client sites at once, so research and reporting scale with your roster instead of your headcount."
+            "text": "Yes. SAGE can combine available Search Console and GA4 data with ranking information to create structured performance reports. It supports on-screen reporting and branded PDF and HTML outputs, including client proposals and a 90-day roadmap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is SAGE Proof of Work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Proof of Work is SAGE's change history for supported website implementations. It includes three functions: verifying that changes remain live, reviewing subsequent Search Console performance signals against untouched control pages, and rolling back SAGE's changes when required. Impact analysis needs at least 17 days of data and can return an inconclusive result when the evidence is insufficient."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to let an AI agent make changes to your website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the AI agent's implementation controls and the level of access it has to your website. SAGE uses a dry-run-first approach for supported website changes, allowing your team to review proposed modifications before applying them. After implementation, SAGE re-fetches affected pages to verify that changes remain in place. Its Proof of Work change history also supports rollback of changes made by SAGE, helping agencies maintain greater visibility and control over website modifications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SAGE perform off-page SEO and link building?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SAGE focuses on on-page SEO operations. It does not execute backlink building or other off-page SEO campaigns. Optional SEOptimer integration can provide backlink profile information, but this should not be confused with backlink acquisition or link-building execution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does SAGE replace an SEO specialist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SAGE is designed to reduce repetitive SEO execution work and help agencies increase delivery capacity. SEO specialists are still needed for strategy, prioritization, contextual judgement and quality control."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I customize SAGE for my agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SAGE supports agency-defined workflows, working rules and client-specific profiles. You can configure its processes to reflect how your agency wants recurring SEO tasks performed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What tools and integrations does SAGE support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SAGE supports Google Search Console, Google Analytics 4, Google PageSpeed and Lighthouse, Google Autocomplete, configured SERP providers, WordPress and optional SEOptimer. Custom API integrations may be required for other websites or systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can SAGE track AI search rankings and citations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SAGE can label recommended actions according to whether they help traditional search results, AI answers or both. This should not be confused with a dedicated prompt-level AI visibility or citation tracking system."
           }
         },
         {
@@ -154,7 +221,15 @@
           "name": "How much does SAGE cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A single agent such as SAGE starts at $499/mo, with full setup, onboarding and integrations included and no long-term contract."
+            "text": "SAGE is available through Novus Automation's agency subscription plans, starting at $499/month for the Solo plan, which includes one AI agent of your choice. For agencies that need multiple agents, the Duo plan starts at $699/month, while the Cluster plan, which includes SAGE, NOVA and SCRIBE, starts at $899/month. All plans include setup, onboarding and integrations with your existing tools. You can also explore SAGE through a 14-day free trial before choosing a plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I try SAGE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can try out SAGE through Novus Automation's 14-day free trial. You can also book a demo to see how its SEO workflows fit your agency's operations."
           }
         }
       ]
@@ -228,147 +303,278 @@
   </nav>
 </header>
 
-<!-- HEADER -->
-<section class="page-head" aria-label="SAGE">
+<!-- ================= HERO ================= -->
+<section class="page-head" aria-label="Meet SAGE">
   <div class="container">
     <nav class="crumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span class="crumb-sep" aria-hidden="true">/</span><a href="/products">Products</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">SAGE</span>
     </nav>
-    <p class="eyebrow center">Product — AI SEO Research Agent</p>
-    <h1 class="big-head">Meet SAGE</h1>
-    <p class="page-sub">SAGE is the AI SEO agent that runs the research, auditing and reporting that eats your team's week — so your strategists spend their time on strategy, not spreadsheets.</p>
+    <p class="eyebrow center">Meet SAGE</p>
+    <h1 class="big-head">An AI Agent for SEO Built Around the Way Your Agency Works</h1>
+    <p class="page-sub">SAGE is an AI SEO agent that helps digital marketing agencies automate recurring SEO workflows, from technical audits and keyword research to on-page implementation, rank tracking and reporting.</p>
+    <p class="page-sub">Give it a task in plain English. SAGE follows your agency's defined processes, works with connected SEO tools to get the work done, returns actionable findings and keeps a record of the changes it makes.</p>
+    <div class="head-cta">
+      <a href="/pricing" class="btn btn-light">Start Your 14-Day Free Trial</a>
+      <a href="/contact" class="btn btn-dark">Book a Demo</a>
+    </div>
+    <p class="head-note">Built inside a live agency. Configurable workflows. Real tool data. Verifiable website changes.</p>
   </div>
 </section>
 
-<!-- WHAT IS -->
+<!-- ================= PROBLEM ================= -->
 <section class="section" style="background:#000">
-  <div class="container prod-grid">
-    <div class="prod-copy reveal-left">
-      <p class="eyebrow">What is SAGE?</p>
-      <p class="prod-lead"><b>SAGE is an <a href="/what-is-ai-seo" style="color:inherit">AI SEO</a> research and intelligence agent for marketing agencies.</b> It runs keyword research, technical site audits, content briefs, AI Overview gap analysis, rank tracking and cannibalization checks — then pulls Google Search Console and GA4 into one view and turns it all into client-ready SEO proposals as PDF.</p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.6;margin-bottom:26px">Most agencies run SEO across a dozen disconnected tools and tabs. SAGE is <b>SEO automation</b> that does the heavy lifting as a single agent: you ask, and it hands back research-grade output in minutes — ready to put in front of a client. It is built for the way agencies actually work, across many clients at once, not for a single in-house site — including an <a href="/seo-agency-for-saas">SEO agency for SaaS companies</a> running the same playbook across every account. See how SAGE works as a configurable <a href="/sage-ai-agent-for-seo">AI agent for SEO</a> that executes and verifies on-page changes.</p>
-      <a href="/contact" class="btn btn-light">Book a SAGE demo</a>
-    </div>
-    <div class="prod-media media-sage reveal-right" aria-hidden="true">
-      <span class="media-glyph">S</span>
-      <span class="media-label">SEO intelligence</span>
-    </div>
+  <div class="container center-head">
+    <h2 class="big-head reveal-blur">SEO Work Shouldn't Mean Repeating the Same Processes for Every Client</h2>
+  </div>
+  <div class="container" style="max-width:820px">
+    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">Managing SEO for multiple clients means your team has to repeatedly crawl websites, identify technical issues, research keywords, review competitors, prepare recommendations, implement changes, monitor rankings and report performance.</p>
+    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">Although these tasks follow repeatable processes, collecting data, switching between tools and documenting changes consumes valuable specialist time. As your client portfolio grows, so does the operational workload.</p>
+    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75;margin-bottom:22px">SAGE helps reduce that repetitive workload by turning your agency's SEO processes into configurable workflows that an AI agent can execute.</p>
+    <p style="color:#c9c9d4;font-size:16.5px;line-height:1.75">Instead of starting each task from scratch, your team can give SAGE a command and let it handle the defined steps.</p>
   </div>
 </section>
 
-<!-- FEATURES -->
+<!-- ================= CAPABILITIES ================= -->
 <section class="section" style="background:#000">
   <div class="container center-head">
     <p class="eyebrow center reveal-up">Capabilities</p>
-    <h2 class="big-head reveal-blur">What SAGE automates</h2>
+    <h2 class="big-head reveal-blur">What SAGE Automates</h2>
+  </div>
+  <div class="container cap-list">
+    <article class="cap-card reveal-up">
+      <h3>Technical SEO audits</h3>
+      <p>SAGE crawls websites and identifies issues such as broken links, redirect chains, missing or duplicate title tags and meta descriptions, missing H1 headings and image alt text, thin and duplicate content, orphan pages, etc.</p>
+      <p>It can also run Google Lighthouse and PageSpeed checks to assess performance, accessibility and Core Web Vitals.</p>
+    </article>
+    <article class="cap-card reveal-up">
+      <h3>AI keyword research and competitor analysis</h3>
+      <p>SAGE can help your team discover keyword ideas through Google Autocomplete, research search results using a configured SERP data source, analyze competitor keyword opportunities, identify content opportunities and prepare SEO content briefs, detect keyword cannibalization across website pages, and organize research into actionable recommendations.</p>
+      <p>Instead of collecting information from multiple sources and manually piecing together a report, your team can run a defined research workflow through SAGE.</p>
+    </article>
+    <article class="cap-card reveal-up">
+      <h3>On-page SEO recommendations and implementation</h3>
+      <p>SAGE identifies opportunities and produces prioritized recommendations. For supported WordPress websites, it can implement changes such as adding and updating internal links, implementing JSON-LD structured data, and updating title tags and meta descriptions.</p>
+      <p>Website changes use a dry-run-first approach. Your team can review the proposed changes before explicitly applying them.</p>
+      <p>Custom-coded websites can also be connected through the required API integrations, depending on the site's architecture and available access.</p>
+    </article>
+    <article class="cap-card reveal-up">
+      <h3>Rank tracking and SEO performance reporting</h3>
+      <p>SAGE can track Google keyword positions and organize them into top 3, top 10, top 30 and not found. It also flags keywords ranking between positions 4 and 15 as striking-distance opportunities that may deserve further attention.</p>
+      <p>You can connect Google Search Console and Google Analytics 4 to bring performance data into your reporting workflows. SAGE can prepare comparisons between current and previous periods, covering available metrics such as clicks and impressions, click-through rate (CTR), average search position, conversions and revenue (where tracking data is available).</p>
+      <p>Reports can be presented through on-screen tables, charts and prioritized task lists, or exported as branded PDF and HTML reports for client delivery.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= PROOF OF WORK ================= -->
+<section class="section" style="background:#000">
+  <div class="container center-head">
+    <p class="eyebrow center reveal-up">Introducing SAGE Proof of Work</p>
+    <h2 class="big-head reveal-blur">Know What Changed, Whether It Stayed Changed and What Happened Next</h2>
+  </div>
+  <div class="container">
+    <p class="pow-lead">Making SEO changes is only one part of delivering SEO services.<br />Your agency also needs to know whether those changes were successfully implemented, whether they remain live and what happened to the relevant search performance signals afterward.<br />SAGE's Proof of Work change log brings these steps together.</p>
+  </div>
+  <div class="container steps">
+    <div class="step reveal-up"><span class="step-n">1</span><h3>Verify — Check that the change is live</h3><p>After SAGE makes a supported website change, it re-fetches the affected page and checks whether the change remains in place.</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">This helps your team distinguish between a recommendation, an attempted implementation and a change that is actually present on the website.</p></div>
+    <div class="step reveal-up"><span class="step-n">2</span><h3>Measure impact — Review performance signals</h3><p>SAGE compares available Search Console data for changed pages before and after implementation.</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">It also compares those pages against untouched pages used as a control, helping your team interpret whether the observed changes are meaningful.</p></div>
+    <div class="step reveal-up"><span class="step-n">3</span><h3>Roll back — Reverse SAGE's changes</h3><p>Need to undo an implementation?</p><p style="color:#b4b4c0;font-size:14px;line-height:1.55;margin-top:10px">SAGE can reverse the changes it originally made. Its rollback process is designed to avoid overwriting subsequent human edits or applying a rollback to the wrong website version.</p></div>
+  </div>
+  <p class="pow-note">The change history gives your agency a more transparent way to review implementation and subsequent performance signals.</p>
+</section>
+
+<!-- ================= HOW SAGE WORKS ================= -->
+<section class="section" style="background:#000">
+  <div class="container center-head">
+    <h2 class="big-head reveal-blur">How SAGE Works</h2>
+  </div>
+  <div class="container steps steps-5">
+    <div class="step reveal-up"><span class="step-n">01</span><h3>Give SAGE a task</h3></div>
+    <div class="step reveal-up"><span class="step-n">02</span><h3>SAGE retrieves the relevant data</h3></div>
+    <div class="step reveal-up"><span class="step-n">03</span><h3>The configured workflow runs</h3></div>
+    <div class="step reveal-up"><span class="step-n">04</span><h3>Review the output before SAGE applies changes</h3></div>
+    <div class="step reveal-up"><span class="step-n">05</span><h3>SAGE rechecks implemented changes and monitors performance</h3></div>
+  </div>
+</section>
+
+<!-- ================= CONFIGURED INTO SAGE ================= -->
+<section class="section" style="background:#000">
+  <div class="container center-head">
+    <h2 class="big-head reveal-blur">Your Agency's SEO Processes. Configured into SAGE.</h2>
+  </div>
+  <div class="container">
+    <p class="sec-lead">Every SEO agency has its own way of working. But a general-purpose AI assistant doesn't know how your agency wants these tasks performed.<br />SAGE can be configured around your agency's processes.</p>
   </div>
   <div class="container feat-grid">
     <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
-      <h3>Keyword &amp; SERP research</h3>
-      <p>Surfaces the terms worth targeting, maps search intent and reads the live SERP so every brief is built against what actually ranks today — not last year's playbook.</p>
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+      <h3>Agency-level workflows</h3>
+      <p>Define the operating rules and working preferences that should guide recurring SEO tasks.</p>
     </article>
     <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 3-4 3 2 4-6"/></svg></span>
-      <h3>Technical site audits</h3>
-      <p>Crawls each client site for the crawl, indexing, speed and structure issues that quietly hold rankings back, then returns a prioritised, plain-English fix list your developers can action.</p>
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+      <h3>Client-specific profiles</h3>
+      <p>Maintain client-specific context and requirements so relevant workflows can follow the appropriate instructions.</p>
     </article>
     <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h6"/></svg></span>
-      <h3>Content briefs &amp; gap analysis</h3>
-      <p>Builds outline-level content briefs and flags the AI Overview, topical and <a href="/blog/seo-automation-guide">keyword gaps</a> your competitors already own, so writers start from a plan instead of a blank page.</p>
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span>
+      <h3>Repeatable task execution</h3>
+      <p>Standardize how recurring SEO activities are performed instead of rebuilding instructions for every task.</p>
     </article>
     <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-8"/></svg></span>
-      <h3>Rank tracking</h3>
-      <p>Monitors keyword positions over time across every client so you can show movement in a report and catch a drop before the client emails you about it.</p>
-    </article>
-    <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 8l7-5 7 5"/></svg></span>
-      <h3>Cannibalization checks</h3>
-      <p>Finds pages competing for the same intent so you can consolidate, redirect and stop splitting your own authority across near-duplicate URLs.</p>
-    </article>
-    <article class="feat-card reveal-up">
-      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/></svg></span>
-      <h3>GSC + GA4 in one view</h3>
-      <p>Pulls Google Search Console and GA4 into a single report and exports a client-ready SEO proposal as PDF — research and reporting stop living in a dozen browser tabs.</p>
+      <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H7l-3 3z"/></svg></span>
+      <h3>Plain-English interaction</h3>
+      <p>Give SAGE commands through its chat interface. Your team doesn't need to construct a complicated prompt for every operation.</p>
     </article>
   </div>
 </section>
 
-<!-- WHO IT'S FOR -->
+<!-- ================= INTEGRATIONS ================= -->
 <section class="section" style="background:#000">
   <div class="container center-head">
-    <p class="eyebrow center reveal-up">Who it's for</p>
-    <h2 class="big-head reveal-blur">Built for agency SEO teams</h2>
+    <h2 class="big-head reveal-blur">Connect SAGE to Your Existing SEO Tools</h2>
   </div>
-  <div class="container why-cards">
-    <article class="why-card why-a reveal-up"><span class="why-num">01</span><h3>SEO &amp; digital agencies</h3><p>Teams running search for a roster of clients who need research and reporting to scale without a new hire per account.</p></article>
-    <article class="why-card why-c reveal-up"><span class="why-num dark">02</span><h3>SaaS &amp; content agencies</h3><p>Shops producing high volumes of content that need briefs, gap analysis and rank tracking to keep every piece earning its place. See our <a href="/seo-agency-for-saas">SaaS SEO</a> approach.</p></article>
-    <article class="why-card why-a reveal-up"><span class="why-num">03</span><h3>Solo consultants &amp; small teams</h3><p>Independents who bill on strategy and want the repeatable research off their plate so they can take on more clients.</p></article>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="section" style="background:#000">
-  <div class="container center-head">
-    <p class="eyebrow center reveal-up">How it works</p>
-    <h2 class="big-head reveal-blur">Live in days, not weeks</h2>
-  </div>
-  <div class="container steps">
-    <div class="step reveal-up"><span class="step-n">01</span><h3>Connect</h3><p>We link SAGE to your Google Search Console and GA4 and set it up around your reporting workflow and client list.</p></div>
-    <div class="step reveal-up"><span class="step-n">02</span><h3>Research</h3><p>SAGE runs the keyword research, audits, gap analysis and rank tracking across your clients on demand.</p></div>
-    <div class="step reveal-up"><span class="step-n">03</span><h3>Deliver</h3><p>You get briefs, rank reports and client-ready PDF proposals — no manual assembly, no copy-paste between tools.</p></div>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section class="faq section" id="faq" aria-label="FAQ">
-  <div class="container faq-topline">
-    <p class="eyebrow center reveal-up">FAQ</p>
-    <h2 class="big-head reveal-blur">SAGE, answered</h2>
-  </div>
-  <div class="container faq-grid">
-    <div class="faq-list reveal-left">
-      <div class="faq-item open">
-        <button class="faq-q"><span>What is SAGE?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>SAGE is an AI SEO research agent built by Novus Automation for marketing agencies. It automates keyword research, site audits, content briefs, AI Overview gap analysis, rank tracking and cannibalization checks, then unifies Google Search Console and GA4 and generates client-ready SEO proposals as PDF.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Is SAGE an AI SEO tool or a done-for-you agent?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>Both. SAGE is an AI SEO agent that we set up and run for you. You do not engineer prompts or babysit a platform — we configure it around your clients and workflows, and your team simply asks for the research or report it needs.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>What can SAGE automate?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>Keyword and SERP research, technical site audits, content briefs and gap analysis, rank tracking, cannibalization checks, and unified GSC + GA4 reporting with exportable client proposals.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Which tools does SAGE integrate with?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>SAGE connects with Google Search Console and GA4 out of the box. Tell us the rest of your stack and we confirm the integration before you commit.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Can SAGE handle multiple clients?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>Yes. SAGE is designed for agencies running SEO across many client sites at once, so research and reporting scale with your roster instead of your headcount.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>How much does SAGE cost?</span><span class="faq-ic"></span></button>
-        <div class="faq-a"><p>A single agent such as SAGE starts at $499/mo, with full setup, onboarding and integrations included and no long-term contract. See <a href="/pricing" style="color:#9a8dff">pricing</a>.</p></div>
-      </div>
+  <div class="container" style="max-width:820px">
+    <p class="sec-lead" style="margin-bottom:30px">SAGE works with connected data sources and services to perform its SEO workflows.</p>
+    <div class="prod-integrations" style="justify-content:center">
+      <span class="int-pill"><span></span>Google Search Console</span>
+      <span class="int-pill"><span></span>Google Analytics 4</span>
+      <span class="int-pill"><span></span>Google PageSpeed / Lighthouse</span>
+      <span class="int-pill"><span></span>Google Autocomplete</span>
+      <span class="int-pill"><span></span>Tavily</span>
+      <span class="int-pill"><span></span>SerpAPI / DataForSEO</span>
+      <span class="int-pill"><span></span>Browser-based Google search</span>
+      <span class="int-pill"><span></span>WordPress</span>
+      <span class="int-pill"><span></span>SEOptimer</span>
     </div>
-    <aside class="faq-cta reveal-right">
-      <div class="faq-glow" aria-hidden="true"></div>
-      <h3>Ready to put SAGE to work?</h3>
-      <a href="/contact" class="btn btn-light">Book a demo</a>
-    </aside>
+  </div>
+</section>
+
+<!-- ================= BUILT FOR ================= -->
+<section class="section" style="background:#000">
+  <div class="container center-head">
+    <h2 class="big-head reveal-blur">Built for Digital Marketing &amp; SEO Agencies With Recurring Client Work</h2>
+  </div>
+  <div class="container" style="max-width:860px">
+    <p class="sec-lead" style="margin-bottom:10px">SAGE is best suited to digital marketing and SEO agencies managing multiple websites and recurring SEO operations.</p>
+    <p style="color:#c9c9d4;font-size:16px;line-height:1.7;text-align:center;margin-bottom:8px">It is a good fit for teams that:</p>
+    <div class="key-box">
+      <ul class="fit-list">
+        <li>Perform technical and on-page audits regularly.</li>
+        <li>Manage ongoing SEO work across client websites.</li>
+        <li>Repeat keyword research and competitor analysis processes.</li>
+        <li>Need to implement and verify on-page changes.</li>
+        <li>Prepare recurring ranking and performance reports.</li>
+        <li>Want to standardize execution across their SEO team.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARISON ================= -->
+<section class="section" style="background:#000">
+  <div class="container center-head">
+    <h2 class="big-head reveal-blur">SAGE vs. a General-Purpose AI Assistant</h2>
+  </div>
+  <div class="container" style="max-width:900px">
+    <p class="sec-lead" style="margin-bottom:12px">ChatGPT and Claude can help with keyword research, SEO audits, recommendations and reporting. But they rely on you to provide the data, connect the tools and guide every step.</p>
+    <p class="sec-lead" style="margin-bottom:26px">SAGE brings everything together in one purpose-built system, turning AI capabilities into complete SEO workflows that can research, analyse, execute and track results.</p>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <thead>
+          <tr><th scope="col">General-purpose AI assistant</th><th scope="col">SAGE</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Can help with different tasks, but isn't built specifically for SEO</td><td>Built specifically for SEO</td></tr>
+          <tr><td>Suggests SEO improvements</td><td>Suggests and implements supported SEO changes</td></tr>
+          <tr><td>Requires you to define and configure workflows for different SEO tasks</td><td>Comes with ready-to-use workflows for different SEO tasks, with minimal manual guidance</td></tr>
+          <tr><td>Requires additional setup, integrations or developer support to connect with websites and implement changes</td><td>Comes with built-in capabilities to connect with websites and implement supported SEO changes</td></tr>
+          <tr><td>Requires custom setup to adapt to your agency's way of working</td><td>Designed around agency workflows, and follows your agency's SOPs and client-specific requirements</td></tr>
+          <tr><td>Doesn't offer built-in SEO rollback management</td><td>Tracks SEO changes, analyses their impact and supports rollbacks</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
 <!-- ================= CTA ================= -->
 <section class="cta" aria-label="Call to action">
   <div class="container cta-inner">
-    <h2 class="cta-head reveal-blur">Automate the research,<br/>keep the strategy</h2>
-    <p class="cta-sub reveal-up">Let SAGE run your SEO research and reporting while your team focuses on the work that wins and keeps clients.</p>
-    <a href="/contact" class="btn btn-dark btn-lg reveal-up">Let's start today</a>
+    <h2 class="cta-head reveal-blur">Ready to Put Your SEO Workflows on Autopilot?</h2>
+    <p class="cta-sub reveal-up">Stop spending specialist time on repetitive SEO tasks. Let SAGE handle recurring workflows while your team focuses on strategy, clients and growth.</p>
+    <p class="cta-sub reveal-up" style="margin-top:-6px"><strong>Try SAGE for 14 Days.</strong></p>
+    <div class="head-cta" style="justify-content:center">
+      <a href="/pricing" class="btn btn-dark btn-lg reveal-up">Start Your Free Trial</a>
+      <a href="/contact" class="btn btn-dark btn-lg reveal-up">Book a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq section" id="faq" aria-label="FAQ">
+  <div class="container faq-topline">
+    <h2 class="big-head reveal-blur">Frequently Asked Questions</h2>
+  </div>
+  <div class="container faq-grid">
+    <div class="faq-list reveal-left">
+      <div class="faq-item open">
+        <button class="faq-q"><span>What is an AI agent for SEO?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>An AI agent for SEO is a software agent designed to carry out SEO-related tasks through connected tools, data sources and defined workflows. It can research keywords, audit websites, identify optimization opportunities, implement supported changes and report on performance.</p><p>SAGE by Novus Automation is a configurable AI agent for digital marketing and SEO agencies that focuses on on-page SEO execution, research, reporting and implementation verification.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What SEO tasks can SAGE automate?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>SAGE can automate technical website audits, keyword research, SERP and competitor analysis, content briefs, keyword cannibalization checks, internal linking recommendations, rank tracking, Search Console and GA4 reporting, and supported WordPress on-page changes.</p><p>It also provides verification, impact analysis and rollback through its Proof of Work change history.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can SAGE make changes directly to my website?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Yes. SAGE can do specific on-page changes to connected WordPress websites, including internal links, JSON-LD structured data, title tags and meta descriptions. It uses a dry-run-first approach, allowing your team to review proposed changes before explicitly applying them. Custom-coded websites require the relevant API integration.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can SAGE generate SEO reports for clients?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Yes. SAGE can combine available Search Console and GA4 data with ranking information to create structured performance reports. It supports on-screen reporting and branded PDF and HTML outputs, including client proposals and a 90-day roadmap.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What is SAGE Proof of Work?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Proof of Work is SAGE's change history for supported website implementations.</p><p>It includes three functions: verifying that changes remain live, reviewing subsequent Search Console performance signals against untouched control pages, and rolling back SAGE's changes when required.</p><p>Impact analysis needs at least 17 days of data and can return an inconclusive result when the evidence is insufficient.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Is it safe to let an AI agent make changes to your website?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>It depends on the AI agent's implementation controls and the level of access it has to your website. SAGE uses a dry-run-first approach for supported website changes, allowing your team to review proposed modifications before applying them.</p><p>After implementation, SAGE re-fetches affected pages to verify that changes remain in place. Its Proof of Work change history also supports rollback of changes made by SAGE, helping agencies maintain greater visibility and control over website modifications.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Does SAGE perform off-page SEO and link building?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>No. SAGE focuses on on-page SEO operations. It does not execute backlink building or other off-page SEO campaigns.</p><p>Optional SEOptimer integration can provide backlink profile information, but this should not be confused with backlink acquisition or link-building execution.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Does SAGE replace an SEO specialist?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>SAGE is designed to reduce repetitive SEO execution work and help agencies increase delivery capacity. SEO specialists are still needed for strategy, prioritization, contextual judgement and quality control.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can I customize SAGE for my agency?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>Yes. SAGE supports agency-defined workflows, working rules and client-specific profiles. You can configure its processes to reflect how your agency wants recurring SEO tasks performed.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What tools and integrations does SAGE support?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>SAGE supports Google Search Console, Google Analytics 4, Google PageSpeed and Lighthouse, Google Autocomplete, configured SERP providers, WordPress and optional SEOptimer.</p><p>Custom API integrations may be required for other websites or systems.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can SAGE track AI search rankings and citations?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>SAGE can label recommended actions according to whether they help traditional search results, AI answers or both. This should not be confused with a dedicated prompt-level AI visibility or citation tracking system.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How much does SAGE cost?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>SAGE is available through Novus Automation's agency subscription plans, starting at $499/month for the Solo plan, which includes one AI agent of your choice.</p><p>For agencies that need multiple agents, the Duo plan starts at $699/month, while the Cluster plan, which includes SAGE, NOVA and SCRIBE, starts at $899/month.</p><p>All plans include setup, onboarding and integrations with your existing tools. You can also explore SAGE through a 14-day free trial before choosing a plan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How can I try SAGE?</span><span class="faq-ic"></span></button>
+        <div class="faq-a"><p>You can try out SAGE through Novus Automation's 14-day free trial. You can also book a demo to see how its SEO workflows fit your agency's operations.</p></div>
+      </div>
+    </div>
+    <aside class="faq-cta reveal-right">
+      <div class="faq-glow" aria-hidden="true"></div>
+      <h3>Ready to put your SEO workflows on autopilot?</h3>
+      <a href="/contact" class="btn btn-light">Book a Demo</a>
+    </aside>
   </div>
 </section>
 
