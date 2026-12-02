@@ -64,6 +64,20 @@
 .cmp td:last-child::before{content:"✓ ";color:#8f82f0;font-weight:700}
 .sec-lead{color:#c6c6d2;font-size:16.5px;line-height:1.7;max-width:720px;margin:0 auto 52px;text-align:center}
 .pow-note{color:#9a9aa5;font-size:14px;line-height:1.6;max-width:720px;margin:30px auto 0;text-align:center}
+/* FAQ — compact single column, AEO/GEO friendly (full answers crawlable, no stranded CTA card) */
+.faq-single{max-width:800px;margin:0 auto}
+.faq-topline{margin-bottom:38px}
+.faq-topline .big-head{font-size:clamp(28px,4vw,42px)}
+.faq-list{gap:12px}
+.faq .faq-q{font-size:15.5px;font-weight:600;padding:17px 22px;gap:14px}
+.faq .faq-ic{width:32px;height:32px}
+.faq .faq-ic::before{width:12px}
+.faq .faq-ic::after{height:12px}
+.faq .faq-a{padding:0 22px}
+.faq .faq-a p{font-size:14px;line-height:1.6;padding-bottom:8px}
+.faq .faq-a p:first-child{padding-top:2px}
+.faq .faq-a p:last-child{padding-bottom:22px}
+.faq-item.open .faq-a{max-height:1000px}
 @media(max-width:980px){.steps.steps-5{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){
   .cap-list{grid-template-columns:1fr}
@@ -560,7 +574,7 @@
   <div class="container faq-topline">
     <h2 class="big-head reveal-blur">Frequently Asked Questions</h2>
   </div>
-  <div class="container faq-grid">
+  <div class="container faq-single">
     <div class="faq-list reveal-left">
       <div class="faq-item open">
         <button class="faq-q"><span>What is an AI agent for SEO?</span><span class="faq-ic"></span></button>
@@ -615,11 +629,6 @@
         <div class="faq-a"><p>You can try out SAGE through Novus Automation's 14-day free trial. You can also book a demo to see how its SEO workflows fit your agency's operations.</p></div>
       </div>
     </div>
-    <aside class="faq-cta reveal-right">
-      <div class="faq-glow" aria-hidden="true"></div>
-      <h3>Ready to put your SEO workflows on autopilot?</h3>
-      <a href="/contact" class="btn btn-light">Book a Demo</a>
-    </aside>
   </div>
 </section>
 
