@@ -29,44 +29,61 @@
 <link rel="icon" type="image/png" href="/assets/logo_dark.png" />
 <style>
 /* page-scoped helpers — built from existing design tokens, no global style change */
+/* tighter vertical rhythm so sections don't float in empty black */
+.sage-page .section{padding:clamp(58px,7vw,92px) 0}
+.sage-page .center-head{margin-bottom:46px}
+/* readable body text: brighter + larger than the washed-out greys */
+.lead-txt{color:#d2d2dc;font-size:16px;line-height:1.75;margin-bottom:16px}
+.lead-txt:last-child{margin-bottom:0}
 .head-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
-.head-note{display:inline-flex;flex-wrap:wrap;gap:10px 14px;justify-content:center;max-width:720px;margin:26px auto 0}
-.head-note span{font-size:12.5px;font-weight:600;letter-spacing:.3px;color:#cbc4ff;background:rgba(99,86,200,.12);border:1px solid rgba(150,130,255,.25);padding:7px 14px;border-radius:30px}
+.head-note{display:inline-flex;flex-wrap:wrap;gap:10px 12px;justify-content:center;max-width:720px;margin:26px auto 0}
+.head-note span{font-size:12.5px;font-weight:600;letter-spacing:.3px;color:#cbc4ff;background:rgba(99,86,200,.14);border:1px solid rgba(150,130,255,.28);padding:7px 14px;border-radius:30px}
 .cap-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.cap-card{border:1px solid var(--line);background:#070708;border-radius:18px;padding:32px;transition:.3s}
-.cap-card:hover{border-color:rgba(150,130,255,.4);transform:translateY(-5px)}
-.cap-card h3{font-size:19px;font-weight:600;margin:16px 0 12px;color:#fff;letter-spacing:-.2px}
-.cap-card p{font-size:14.5px;color:#b4b4c0;line-height:1.65;margin-bottom:12px}
+.cap-card{border:1px solid var(--line);background:linear-gradient(180deg,#0c0c11,#070708);border-radius:18px;padding:30px 32px;transition:.3s}
+.cap-card:hover{border-color:rgba(150,130,255,.45);transform:translateY(-5px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.cap-card h3{font-size:19px;font-weight:600;margin:16px 0 10px;color:#fff;letter-spacing:-.2px}
+.cap-card p{font-size:15px;color:#c3c3ce;line-height:1.65;margin-bottom:12px}
 .cap-card p:last-child{margin-bottom:0}
+.cap-ul{list-style:none;margin:4px 0 14px;padding:0}
+.cap-ul li{position:relative;padding-left:24px;margin-bottom:8px;color:#c3c3ce;font-size:14.5px;line-height:1.5}
+.cap-ul li:last-child{margin-bottom:0}
+.cap-ul li::before{content:"";position:absolute;left:2px;top:7px;width:8px;height:8px;border-radius:2px;background:#8f82f0;transform:rotate(45deg)}
 .proof-grid.pow3{grid-template-columns:repeat(3,1fr)}
-.proof-card .pc-num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700;font-size:16px;color:#fff;margin-bottom:18px}
-.proof-card p.pc-sub{color:#aba9bd;margin-top:10px}
+.proof-card{padding:30px}
+.proof-card .pc-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.proof-card .pc-num{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);font-weight:700;font-size:16px;color:#fff;flex:none}
+.proof-card .proof-tag{margin-bottom:0}
+.proof-card h3{margin-bottom:10px}
+.proof-card p{color:#cbc9d8}
+.proof-card p.pc-sub{color:#a9a7bd;margin-top:10px;font-size:13.5px}
 .feat-grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.feat-grid .feat-card p{font-size:14.5px;color:#c3c3ce}
 .steps.steps-5{grid-template-columns:repeat(5,1fr)}
-.steps.steps-5 .step{padding:28px 22px}
-.steps.steps-5 .step h3{font-size:15.5px;line-height:1.4}
+.steps.steps-5 .step{padding:26px 20px}
+.steps.steps-5 .step h3{font-size:15px;line-height:1.4;color:#eceaf5}
+.steps.steps-5 .step-n{font-size:34px;margin-bottom:12px}
 .prod-integrations{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
-.int-pill{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid var(--line);background:#0b0b0f;border-radius:40px;font-size:14px;font-weight:600;color:#d7d7e0;transition:.25s}
-.int-pill:hover{border-color:rgba(150,130,255,.4);transform:translateY(-2px)}
+.int-pill{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid var(--line);background:#0b0b0f;border-radius:40px;font-size:14px;font-weight:600;color:#dcdce4;transition:.25s}
+.int-pill:hover{border-color:rgba(150,130,255,.45);transform:translateY(-2px)}
 .int-pill span{width:7px;height:7px;border-radius:50%;background:#8f82f0;flex:none}
 .fit-list{list-style:none;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 30px}
-.fit-list li{position:relative;padding-left:32px;color:#d4d4de;font-size:15.5px;line-height:1.55}
-.fit-list li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(99,86,200,.2);border:1px solid rgba(150,130,255,.55)}
+.fit-list li{position:relative;padding-left:32px;color:#d9d9e2;font-size:15.5px;line-height:1.55}
+.fit-list li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(99,86,200,.22);border:1px solid rgba(150,130,255,.6)}
 .fit-list li::after{content:"";position:absolute;left:6px;top:7px;width:7px;height:4px;border-left:2px solid #b2abfb;border-bottom:2px solid #b2abfb;transform:rotate(-45deg)}
 .cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;margin-top:10px}
-.cmp{width:100%;border-collapse:collapse;min-width:600px;font-size:14.5px}
-.cmp th,.cmp td{text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.cmp{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
+.cmp th,.cmp td{text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
 .cmp thead th{font-size:12.5px;letter-spacing:.4px;text-transform:uppercase;background:#0b0b0f;color:#9a9aa5}
 .cmp thead th:last-child{color:#cbc4ff}
-.cmp td:first-child{color:#b4b4c0}
-.cmp td:last-child{color:#eceaf5;font-weight:500;background:rgba(99,86,200,.08)}
+.cmp td:first-child{color:#bdbdc8}
+.cmp td:last-child{color:#f0eff7;font-weight:500;background:rgba(99,86,200,.08);padding-left:40px;position:relative}
 .cmp tbody tr:last-child td{border-bottom:0}
-.cmp td:last-child::before{content:"✓ ";color:#8f82f0;font-weight:700}
-.sec-lead{color:#c6c6d2;font-size:16.5px;line-height:1.7;max-width:720px;margin:0 auto 52px;text-align:center}
-.pow-note{color:#9a9aa5;font-size:14px;line-height:1.6;max-width:720px;margin:30px auto 0;text-align:center}
+.cmp td:last-child::before{content:"✓";position:absolute;left:20px;color:#9a8dff;font-weight:700}
+.sec-lead{color:#cbcbd6;font-size:16px;line-height:1.7;max-width:720px;margin:0 auto 46px;text-align:center}
+.pow-note{color:#a7a7b4;font-size:14px;line-height:1.6;max-width:720px;margin:30px auto 0;text-align:center}
 /* FAQ — compact single column, AEO/GEO friendly (full answers crawlable, no stranded CTA card) */
 .faq-single{max-width:800px;margin:0 auto}
-.faq-topline{margin-bottom:38px}
+.faq-topline{margin-bottom:36px}
 .faq-topline .big-head{font-size:clamp(28px,4vw,42px)}
 .faq-list{gap:12px}
 .faq .faq-q{font-size:15.5px;font-weight:600;padding:17px 22px;gap:14px}
@@ -84,7 +101,15 @@
   .proof-grid.pow3{grid-template-columns:1fr}
   .feat-grid.cols-2{grid-template-columns:1fr}
 }
-@media(max-width:700px){.fit-list{grid-template-columns:1fr}.steps.steps-5{grid-template-columns:1fr}}
+@media(max-width:700px){
+  .fit-list{grid-template-columns:1fr}
+  .steps.steps-5{grid-template-columns:1fr}
+  .sage-page .big-head{font-size:clamp(27px,8vw,34px);letter-spacing:-.5px}
+  .sage-page .page-sub,.lead-txt,.sec-lead{font-size:15.5px}
+  .cap-card{padding:24px 22px}
+  .sage-page .prod-media{min-height:220px}
+  .head-note span{font-size:11.5px;padding:6px 11px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -265,7 +290,7 @@
 }
 </script>
 </head>
-<body>
+<body class="sage-page">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KL7WZSXZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
@@ -359,10 +384,10 @@
     <div class="prod-copy reveal-left">
       <p class="eyebrow">The problem</p>
       <p class="prod-lead"><b>SEO work shouldn't mean repeating the same processes for every client.</b></p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">Managing SEO for multiple clients means your team has to repeatedly crawl websites, identify technical issues, research keywords, review competitors, prepare recommendations, implement changes, monitor rankings and report performance.</p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">Although these tasks follow repeatable processes, collecting data, switching between tools and documenting changes consumes valuable specialist time. As your client portfolio grows, so does the operational workload.</p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:18px">SAGE helps reduce that repetitive workload by turning your agency's SEO processes into configurable workflows that an AI agent can execute.</p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7">Instead of starting each task from scratch, your team can give SAGE a command and let it handle the defined steps.</p>
+      <p style="color:#d2d2dc;font-size:16px;line-height:1.75;margin-bottom:18px">Managing SEO for multiple clients means your team has to repeatedly crawl websites, identify technical issues, research keywords, review competitors, prepare recommendations, implement changes, monitor rankings and report performance.</p>
+      <p style="color:#d2d2dc;font-size:16px;line-height:1.75;margin-bottom:18px">Although these tasks follow repeatable processes, collecting data, switching between tools and documenting changes consumes valuable specialist time. As your client portfolio grows, so does the operational workload.</p>
+      <p style="color:#d2d2dc;font-size:16px;line-height:1.75;margin-bottom:18px">SAGE helps reduce that repetitive workload by turning your agency's SEO processes into configurable workflows that an AI agent can execute.</p>
+      <p style="color:#d2d2dc;font-size:16px;line-height:1.75">Instead of starting each task from scratch, your team can give SAGE a command and let it handle the defined steps.</p>
     </div>
     <div class="prod-media media-sage reveal-right" aria-hidden="true">
       <span class="media-glyph">S</span>
@@ -381,19 +406,39 @@
     <article class="cap-card reveal-up">
       <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 3-4 3 2 4-6"/></svg></span>
       <h3>Technical SEO audits</h3>
-      <p>SAGE crawls websites and identifies issues such as broken links, redirect chains, missing or duplicate title tags and meta descriptions, missing H1 headings and image alt text, thin and duplicate content, orphan pages, etc.</p>
+      <p>SAGE crawls websites and identifies issues such as:</p>
+      <ul class="cap-ul">
+        <li>broken links and redirect chains</li>
+        <li>missing or duplicate title tags and meta descriptions</li>
+        <li>missing H1 headings and image alt text</li>
+        <li>thin and duplicate content</li>
+        <li>orphan pages, etc.</li>
+      </ul>
       <p>It can also run Google Lighthouse and PageSpeed checks to assess performance, accessibility and Core Web Vitals.</p>
     </article>
     <article class="cap-card reveal-up">
       <span class="feat-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
       <h3>AI keyword research and competitor analysis</h3>
-      <p>SAGE can help your team discover keyword ideas through Google Autocomplete, research search results using a configured SERP data source, analyze competitor keyword opportunities, identify content opportunities and prepare SEO content briefs, detect keyword cannibalization across website pages, and organize research into actionable recommendations.</p>
+      <p>SAGE can help your team:</p>
+      <ul class="cap-ul">
+        <li>discover keyword ideas through Google Autocomplete</li>
+        <li>research search results using a configured SERP data source</li>
+        <li>analyze competitor keyword opportunities</li>
+        <li>identify content opportunities and prepare SEO content briefs</li>
+        <li>detect keyword cannibalization across website pages</li>
+        <li>organize research into actionable recommendations</li>
+      </ul>
       <p>Instead of collecting information from multiple sources and manually piecing together a report, your team can run a defined research workflow through SAGE.</p>
     </article>
     <article class="cap-card reveal-up">
       <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h6"/></svg></span>
       <h3>On-page SEO recommendations and implementation</h3>
-      <p>SAGE identifies opportunities and produces prioritized recommendations. For supported WordPress websites, it can implement changes such as adding and updating internal links, implementing JSON-LD structured data, and updating title tags and meta descriptions.</p>
+      <p>SAGE identifies opportunities and produces prioritized recommendations. For supported WordPress websites, it can implement changes such as:</p>
+      <ul class="cap-ul">
+        <li>adding and updating internal links</li>
+        <li>implementing JSON-LD structured data</li>
+        <li>updating title tags and meta descriptions</li>
+      </ul>
       <p>Website changes use a dry-run-first approach. Your team can review the proposed changes before explicitly applying them.</p>
       <p>Custom-coded websites can also be connected through the required API integrations, depending on the site's architecture and available access.</p>
     </article>
@@ -401,7 +446,13 @@
       <span class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-8"/></svg></span>
       <h3>Rank tracking and SEO performance reporting</h3>
       <p>SAGE can track Google keyword positions and organize them into top 3, top 10, top 30 and not found. It also flags keywords ranking between positions 4 and 15 as striking-distance opportunities that may deserve further attention.</p>
-      <p>You can connect Google Search Console and Google Analytics 4 to bring performance data into your reporting workflows. SAGE can prepare comparisons between current and previous periods, covering available metrics such as clicks and impressions, click-through rate (CTR), average search position, conversions and revenue (where tracking data is available).</p>
+      <p>You can connect Google Search Console and Google Analytics 4 to bring performance data into your reporting workflows. SAGE can prepare comparisons between current and previous periods, covering available metrics such as:</p>
+      <ul class="cap-ul">
+        <li>clicks and impressions</li>
+        <li>click-through rate (CTR)</li>
+        <li>average search position</li>
+        <li>conversions and revenue (where tracking data is available)</li>
+      </ul>
       <p>Reports can be presented through on-screen tables, charts and prioritized task lists, or exported as branded PDF and HTML reports for client delivery.</p>
     </article>
   </div>
@@ -418,22 +469,19 @@
   </div>
   <div class="container proof-grid pow3">
     <article class="proof-card reveal-up">
-      <span class="pc-num">1</span>
-      <span class="proof-tag">Verify</span>
+      <div class="pc-head"><span class="pc-num">1</span><span class="proof-tag">Verify</span></div>
       <h3>Check that the change is live</h3>
       <p>After SAGE makes a supported website change, it re-fetches the affected page and checks whether the change remains in place.</p>
       <p class="pc-sub">This helps your team distinguish between a recommendation, an attempted implementation and a change that is actually present on the website.</p>
     </article>
     <article class="proof-card reveal-up">
-      <span class="pc-num">2</span>
-      <span class="proof-tag">Measure impact</span>
+      <div class="pc-head"><span class="pc-num">2</span><span class="proof-tag">Measure impact</span></div>
       <h3>Review performance signals</h3>
       <p>SAGE compares available Search Console data for changed pages before and after implementation.</p>
       <p class="pc-sub">It also compares those pages against untouched pages used as a control, helping your team interpret whether the observed changes are meaningful.</p>
     </article>
     <article class="proof-card reveal-up">
-      <span class="pc-num">3</span>
-      <span class="proof-tag">Roll back</span>
+      <div class="pc-head"><span class="pc-num">3</span><span class="proof-tag">Roll back</span></div>
       <h3>Reverse SAGE's changes</h3>
       <p>Need to undo an implementation?</p>
       <p class="pc-sub">SAGE can reverse the changes it originally made. Its rollback process is designed to avoid overwriting subsequent human edits or applying a rollback to the wrong website version.</p>
@@ -492,7 +540,7 @@
     <div class="prod-copy reveal-left">
       <p class="eyebrow">Integrations</p>
       <p class="prod-lead"><b>Connect SAGE to Your Existing SEO Tools</b></p>
-      <p style="color:#b4b4c0;font-size:15.5px;line-height:1.7;margin-bottom:24px">SAGE works with connected data sources and services to perform its SEO workflows.</p>
+      <p style="color:#d2d2dc;font-size:16px;line-height:1.75;margin-bottom:24px">SAGE works with connected data sources and services to perform its SEO workflows.</p>
       <div class="prod-integrations">
         <span class="int-pill"><span></span>Google Search Console</span>
         <span class="int-pill"><span></span>Google Analytics 4</span>
