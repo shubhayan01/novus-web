@@ -244,7 +244,10 @@ a{text-decoration:none;color:inherit}
 .footer-col{list-style:none;display:flex;flex-direction:column;gap:14px}
 .footer-col a{font-size:15px;color:#e7e6f2;transition:.2s}
 .footer-col a:hover{color:#fff;padding-left:4px}
-.footer-contact h4{font-size:15px;font-weight:700;margin-bottom:16px}
+.footer-contact h3{font-size:15px;font-weight:700;margin-bottom:16px}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:#fff;color:#0b0b0f;padding:10px 16px;border-radius:0 0 10px 0;font-weight:600;font-size:14px;text-decoration:none}
+.skip-link:focus{left:0}
+main{display:block}
 .footer-contact a{display:block;font-size:15px;color:#d9d8e8;margin-bottom:10px}
 .socials{display:flex;gap:12px;margin-top:22px}
 .socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:.25s}
