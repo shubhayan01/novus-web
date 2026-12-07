@@ -3,7 +3,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/sage", "destination": "/sage-ai-agent-for-seo", "permanent": true }
+    { "source": "/sage", "destination": "/sage-ai-agent-for-seo", "permanent": true },
+    { "source": "/scribe", "destination": "/scribe-ai-content-agent", "permanent": true }
   ],
   "headers": [
     {

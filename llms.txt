@@ -11,7 +11,7 @@ Novus Automation offers three AI agents, available on month-to-month agency subs
 ## Products
 - [SAGE — AI agent for SEO](https://www.itsnovus.com/sage-ai-agent-for-seo): audits, keyword research, on-page fixes, rank tracking and reporting for agencies.
 - [NOVA — AI sales automation](https://www.itsnovus.com/nova): sales pipeline automation for agencies.
-- [SCRIBE — AI content operations](https://www.itsnovus.com/scribe): content production and operations for agencies.
+- [SCRIBE — AI content operations](https://www.itsnovus.com/scribe-ai-content-agent): content production and operations for agencies.
 - [Product overview](https://www.itsnovus.com/products): compare SAGE, NOVA and SCRIBE.
 - [Pricing](https://www.itsnovus.com/pricing): Solo $499/mo, Duo $699/mo, Cluster $899/mo; 14-day free trial.
 
