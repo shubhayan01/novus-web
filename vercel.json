@@ -4,7 +4,8 @@
   "trailingSlash": false,
   "redirects": [
     { "source": "/sage", "destination": "/sage-ai-agent-for-seo", "permanent": true },
-    { "source": "/scribe", "destination": "/scribe-ai-content-agent", "permanent": true }
+    { "source": "/scribe", "destination": "/scribe-ai-content-agent", "permanent": true },
+    { "source": "/nova", "destination": "/nova-ai-sales-agent", "permanent": true }
   ],
   "headers": [
     {
