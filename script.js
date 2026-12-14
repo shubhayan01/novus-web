@@ -226,6 +226,9 @@
     } else if (a.classList.contains("btn") && (href === "/contact" || href.indexOf("/contact") === 0)) {
       // primary CTAs that drive to the contact page (trial, demo, get started, etc.)
       window.dataLayer.push({ event: "cta_click", cta_text: label, cta_location: location.pathname });
+    } else if (href === "/pricing" || href.indexOf("/pricing") === 0) {
+      // any click through to the pricing page
+      window.dataLayer.push({ event: "pricing_click", cta_text: label, cta_location: location.pathname });
     }
   });
 })();
