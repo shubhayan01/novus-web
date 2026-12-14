@@ -128,6 +128,8 @@
       // Fire a conversion event for GTM / GA4 (configure as a conversion in your container)
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: "form_submit", form_name: "contact" });
+      // GA4-recommended lead event — mark THIS as the Key Event / conversion
+      window.dataLayer.push({ event: "generate_lead", form_name: "contact", lead_source: "contact_form" });
     };
 
     form.addEventListener("submit", async (e) => {
@@ -177,6 +179,8 @@
         demo.classList.add("sent");
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: "form_submit", form_name: "book_a_demo" });
+        // GA4-recommended lead event — mark THIS as the Key Event / conversion
+        window.dataLayer.push({ event: "generate_lead", form_name: "book_a_demo", lead_source: "book_a_demo" });
       };
       if (!endpoint || endpoint.includes("YOUR_FORM_ID")) {
         const body = [`Name: ${val("name")}`, `Contact: ${val("contact")}`, "", val("message")].join("\n");
@@ -207,4 +211,21 @@
       while (clone.firstChild) track.appendChild(clone.firstChild);
     });
   }
+
+  /* ---- CTA & contact click events for GA4 (pushed to dataLayer) ---- */
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    const href = (a.getAttribute("href") || "").trim();
+    const label = (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
+    if (href.indexOf("tel:") === 0) {
+      window.dataLayer.push({ event: "contact_click", method: "phone", link_text: label });
+    } else if (href.indexOf("mailto:") === 0) {
+      window.dataLayer.push({ event: "contact_click", method: "email", link_text: label });
+    } else if (a.classList.contains("btn") && (href === "/contact" || href.indexOf("/contact") === 0)) {
+      // primary CTAs that drive to the contact page (trial, demo, get started, etc.)
+      window.dataLayer.push({ event: "cta_click", cta_text: label, cta_location: location.pathname });
+    }
+  });
 })();
