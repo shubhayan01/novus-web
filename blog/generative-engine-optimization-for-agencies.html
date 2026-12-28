@@ -29,6 +29,15 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Spectral:wght@400;500;600&display=swap" /></noscript>
 <link rel="stylesheet" href="/styles.css" />
 <link rel="icon" type="image/png" href="/assets/logo_dark.png" />
+<style>
+.geo-asset{margin:28px 0}
+.geo-asset .tbl-wrap{overflow-x:auto;border:1px solid rgba(255,255,255,.12);border-radius:14px}
+.geo-asset table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:520px}
+.geo-asset th,.geo-asset td{text-align:left;padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.09);vertical-align:top;color:#d2d2de}
+.geo-asset th{color:#fff;font-weight:600;background:rgba(143,130,240,.14);font-size:12.5px;letter-spacing:.02em}
+.geo-asset tr:last-child td{border-bottom:0}
+.geo-asset caption{caption-side:bottom;color:#9a9aa8;font-size:12.5px;margin-top:9px;text-align:left;font-style:italic}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,18 +84,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is generative engine optimization (GEO)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Generative engine optimization (GEO) is the practice of making a page more likely to be used and cited inside AI-generated answers — the summaries produced by Google AI Overviews, ChatGPT, Gemini, Perplexity and similar engines. It overlaps heavily with SEO: the same crawlable, authoritative, well-structured content that ranks also tends to get cited, but GEO adds an extra focus on being easy for a model to extract and quote."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is GEO different from SEO and AEO?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GEO, AEO (answer engine optimization) and SEO describe overlapping work more than separate disciplines. Google's own guidance says optimizing for its AI features is still SEO, with no special technical requirements beyond standard best practices. The practical difference is emphasis: GEO cares about being quoted inside an answer, not only ranking a blue link, so it leans harder on clear structure, direct answers, cited evidence and third-party authority."
+            "text": "GEO, AEO (answer engine optimization) and SEO describe overlapping work more than separate disciplines. Google's own guidance says optimizing for its AI features is still SEO — the same crawlable, useful, well-structured content, with no special files or schema required on its side. The practical difference is emphasis: GEO cares about being quoted inside an answer, not only ranking a blue link, so it leans harder on clear structure, direct answers, cited evidence and third-party authority."
           }
         },
         {
@@ -194,7 +195,7 @@
     <div class="post-meta">
       <span><a href="/author/shubham-kapoor" rel="author" style="color:inherit;text-decoration:underline">Shubham Kapoor</a></span><span class="dot"></span>
       <span>28 Dec 2026</span><span class="dot"></span>
-      <span>10 min read</span>
+      <span>11 min read</span>
     </div>
   </div>
 </section>
@@ -220,22 +221,22 @@
 
     <h2>What is generative engine optimization?</h2>
     <p>Generative engine optimization is the practice of making a page more likely to be <em>used and cited</em> inside an AI-generated answer — the summaries produced by Google AI Overviews, ChatGPT, Gemini and Perplexity. Where classic SEO optimizes to rank a link that a human clicks, GEO optimizes to be the source a model pulls from when it writes the answer directly.</p>
-    <p>You'll also see this called AEO (answer engine optimization) or "AI search optimization." Don't get hung up on the acronyms — they describe overlapping work, not separate disciplines. In fact, <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google's own guidance</a> is blunt: there are "no additional requirements" to appear in AI Overviews or AI Mode beyond standard SEO best practices, and creating genuinely useful content will influence your presence in AI search "more than any of the other suggestions." The honest framing for clients is that GEO isn't a new channel you buy instead of SEO — it's the same foundation of crawlable, authoritative, well-structured content, aimed at a new surface.</p>
+    <p>You'll also see this called AEO (answer engine optimization) or "AI search optimization." Don't get hung up on the acronyms — they describe overlapping work, not separate disciplines. In fact, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google's own AI optimization guide</a> is blunt: optimizing for generative AI search "is optimizing for the search experience, and thus still SEO." It even names tactics you can skip — llms.txt files, content "chunking" and special schema — and says genuinely useful content matters more than any single trick. The one hard requirement it adds is prosaic: the page has to be indexed, and your site has to be opted in to AI features in Search Console. So the honest framing for clients is that GEO isn't a new channel you buy instead of SEO — it's the same foundation of crawlable, authoritative, well-structured content, aimed at a new surface.</p>
 
     <h2>Why agencies should care right now</h2>
-    <p>The behaviour shift is real and measurable, even if the exact numbers are noisy. At its 2026 I/O event, Google said AI Overviews reach more than 2.5 billion users a month, and independent trackers estimate the feature now appears on roughly half of searches. On the assistant side, ChatGPT still sends the large majority of measurable AI referral traffic — an SE Ranking study of 100,000+ sites put its share around 75% in early 2026, with Gemini and Perplexity splitting most of the remainder. Read those together and the takeaway is simple: a meaningful share of your clients' category research is now happening inside an answer, not a results page.</p>
-    <p>Here's the part that should get an agency's attention. Being cited in that answer does <em>not</em> map cleanly to classic rank anymore. One 2026 analysis found only about 38% of AI citations came from pages ranking in Google's top 10 — down from roughly three-quarters a year earlier. In other words, the model is pulling from pages your competitors' SEO teams may have written off as "not ranking well enough to matter." That gap is exactly where a sharp agency can win visibility for a client faster than it could on the traditional SERP.</p>
+    <p>The behaviour shift is real and measurable, even if the exact numbers are noisy. At its <a href="https://blog.google/innovation-and-ai/sundar-pichai-io-2026/" target="_blank" rel="noopener">2026 I/O event</a>, Google said AI Overviews reach more than 2.5 billion users a month, and independent trackers estimate the feature now appears on roughly half of searches. On the assistant side, ChatGPT still sends the large majority of measurable AI referral traffic — an <a href="https://seranking.com/blog/ai-traffic-research-study/" target="_blank" rel="noopener">SE Ranking study of 101,000+ sites</a> put its share near 75% across 2026, with Gemini and Perplexity splitting most of the remainder.</p>
+    <p>Here's the part that should get an agency's attention. Being cited in that answer does <em>not</em> map cleanly to classic rank anymore. <a href="https://ahrefs.com/blog/ai-overview-citations-top-10/" target="_blank" rel="noopener">Ahrefs' 2026 study</a> of four million Google AI Overview citations found only about 38% of cited pages also ranked in the top 10 for that same query. An earlier Ahrefs study put the figure near 76%, but the two aren't a clean comparison — the later one used a far larger sample and ran after AI Overviews moved to a new underlying model — so read it as "plenty of cited pages don't rank well," not a precise year-over-year collapse. Either way, the engines are pulling from pages your competitors' SEO teams may have written off as "not ranking well enough to matter." That gap is where a sharp agency can win AI visibility for a client faster than it could on the traditional SERP.</p>
 
     <blockquote>The question has shifted from "where does my client rank?" to "when a buyer asks the AI about this category, does my client get named — and what does the AI say about them?"</blockquote>
 
     <h2>What actually gets a page cited in AI answers</h2>
-    <p>Across the credible research and our own work, the pages that get pulled into answers share three traits. Think of it as a hierarchy: a page has to be <em>findable</em>, then <em>extractable</em>, then <em>trusted</em>.</p>
+    <p>Across the credible research — and the client prompt-tests we run (there's a template for one further down) — the pages that get pulled into answers share three traits. Think of it as a hierarchy: a page has to be <em>findable</em>, then <em>extractable</em>, then <em>trusted</em>.</p>
 
     <h3>1. It's retrievable</h3>
-    <p>If a crawler can't reach it, it can't be cited — full stop. That means clean crawlability, not blocking AI crawlers you actually want (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and the rest) in robots.txt unless there's a real reason, fast-loading pages, and content that lives in the HTML rather than only rendering after a heavy client-side script. This is unglamorous technical hygiene, and it's where a surprising number of clients quietly fail.</p>
+    <p>If a crawler can't reach it, it can't be cited — full stop. That means clean crawlability, not blocking the AI crawlers you actually want — GPTBot and OAI-SearchBot (OpenAI), ClaudeBot (Anthropic), PerplexityBot and the rest — in robots.txt without a real reason, plus fast-loading pages and content that lives in the HTML rather than only rendering after a heavy client-side script. One nuance worth getting right: <b>Google-Extended isn't a crawler.</b> It's a robots.txt token that only controls whether your content is used to train and ground Gemini models — blocking it does <em>not</em> remove you from Google's AI Overviews, which are served through ordinary Googlebot indexing. This is unglamorous technical hygiene, and it's where a surprising number of clients quietly fail.</p>
 
     <h3>2. It's structured to be extracted</h3>
-    <p>AI engines don't read a 2,000-word essay top to bottom and summarize it; they lift small, self-contained chunks. So the pages that win are the ones that answer a question cleanly in the first two or three sentences under a clear, question-shaped heading — before any throat-clearing. Practical moves: lead each section with a direct answer, use descriptive H2s and H3s phrased the way people ask, keep key facts in short paragraphs or lists rather than buried mid-sentence, and add <b>FAQ, Article and Organization schema</b> so machines can parse the page's structure and entities. None of this is exotic; it's the same answer-first discipline that makes content readable for humans.</p>
+    <p>Write so a machine can lift a clean answer without reading the whole page: lead each section with a direct answer under a clear, question-shaped heading, phrase H2s and H3s the way people actually ask, and keep key facts in short paragraphs or lists rather than buried mid-sentence. Be careful how you <em>sell</em> this, though. Google is explicit that it needs no special "chunking" or schema to use your content in AI Overviews, so treat it as plain readability and standard SEO hygiene, not a secret formula. Schema (Article, Organization and the like) is still worth keeping as machine-readable structure — but note that <b>Google stopped showing FAQ rich results on 7 May 2026</b>, so FAQ markup no longer earns anything in Google's results; whether that structure helps you get quoted on ChatGPT or Perplexity is plausible but, honestly, unproven. The reason to write clean, answer-first content is that it demonstrably helps humans — and almost certainly doesn't hurt anywhere else.</p>
 
     <h3>3. It's backed by evidence and authority</h3>
     <p>This is the lever most teams underuse. The foundational <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener">Princeton-led GEO study</a> (presented at KDD 2024, across 10,000 queries) found that adding cited sources, direct quotations and relevant statistics to a page could raise its visibility inside generative-engine answers by up to 40% — while keyword stuffing actually <em>hurt</em>. Models favour content that reads as credible and quotable. Off the page, authority compounds: third-party mentions, being referenced on sources the engines already trust, consistent brand entity signals, and genuine expertise all raise the odds that an engine names your client when it has a choice. You can't fake this, which is precisely why it's defensible once you build it.</p>
@@ -253,6 +254,40 @@
 
     <p>Steps 2 and 5 are the ones that quietly eat an agency alive at scale — crawling, prompt-testing and re-testing across four engines for twenty clients every month is not work a human should be doing by hand. It's exactly the kind of repetitive, high-volume loop that <a href="/seo-automation">SEO automation</a> and <a href="/blog/ai-agents-for-seo">AI agents for SEO</a> are built to absorb, so your strategists spend their time on steps 3 and 4 where judgment actually pays.</p>
 
+    <h2>Steal this: a starter prompt set and report</h2>
+    <p>Here's the skeleton we hand a new client. Start with a prompt set that mirrors how their buyers actually search, grouped so you can read the result at a glance — adapt the bracketed parts per client:</p>
+    <div class="geo-asset">
+      <div class="tbl-wrap">
+      <table>
+        <caption>Sample GEO prompt set — run each across ChatGPT, Gemini, Perplexity and Google AI Overviews.</caption>
+        <thead><tr><th>Prompt type</th><th>Example prompt</th><th>What it tells you</th></tr></thead>
+        <tbody>
+          <tr><td>Category / discovery</td><td>"best [category] for [audience]"</td><td>Whether the client shows up when a buyer has no brand in mind yet</td></tr>
+          <tr><td>Comparison</td><td>"[client] vs [competitor]"</td><td>How the AI frames the client against a named rival</td></tr>
+          <tr><td>Reputation</td><td>"is [client] any good", "[client] reviews"</td><td>The sentiment and sources the AI leans on for trust</td></tr>
+          <tr><td>Problem-led</td><td>"how to [job the client solves]"</td><td>Whether the client is cited as a solution, not just a brand</td></tr>
+          <tr><td>Branded</td><td>"what does [client] do"</td><td>Whether the AI even has the entity right</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <p>Then score every result the same way, every cycle. The report clients actually understand is a simple share-of-voice grid — cited, mentioned, or absent — per engine. A before-and-after for a single prompt looks like this:</p>
+    <div class="geo-asset">
+      <div class="tbl-wrap">
+      <table>
+        <caption>Illustrative only — a worked example of the scoring, not a specific client result.</caption>
+        <thead><tr><th>Engine</th><th>Before</th><th>After one cycle</th></tr></thead>
+        <tbody>
+          <tr><td>Google AI Overview</td><td>Absent</td><td>Cited — links the client's comparison page</td></tr>
+          <tr><td>ChatGPT</td><td>Competitor named, client not</td><td>Client mentioned alongside the competitor</td></tr>
+          <tr><td>Perplexity</td><td>Absent</td><td>Cited — pulls the client's FAQ answer</td></tr>
+          <tr><td>Gemini</td><td>Absent</td><td>Still absent — flagged for next cycle</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <p>Two things make this honest and useful: you track the <em>same</em> prompts every cycle so movement is real, and you show the misses as plainly as the wins. That "still absent" row is the point — it's next month's work, and it keeps the report from reading like a victory lap.</p>
+
     <h2>How to productize GEO as an agency service</h2>
     <p>The strategy only becomes revenue when it's packaged. A clean way to productize the loop above:</p>
     <ul>
@@ -268,17 +303,13 @@
     <p>GEO also isn't a replacement for SEO or for being a genuinely good, well-known brand — it's a layer on top. If a client has thin content, no authority and a reputation problem, GEO won't paper over it; the models will reflect the same weak signals back. And the metrics are younger and messier than rank tracking: expect noisy data and set that expectation with clients up front. Used honestly, GEO is a real edge. Sold as a magic citation machine, it's a refund waiting to happen.</p>
 
     <h2>Where Novus fits</h2>
-    <p><a href="/sage-ai-agent-for-seo">SAGE</a>, our AI SEO agent, runs the measurable parts of this loop for you: it does AI Overview gap analysis, checks the technical foundation that makes pages retrievable, and flags the actions that make a page more likely to be cited — across your whole client roster, on schedule. <a href="/scribe-ai-content-agent">SCRIBE</a>, our content agent, helps produce the answer-first, evidence-backed pages the engines actually quote while holding each client's brand voice. Both are set up and run for you from <a href="/pricing">$499/mo</a> — no tool for your team to learn, no workflow to build. To gauge how much of your SEO and GEO process is already hands-off, run the free <a href="/seo-automation-checklist">SEO Automation Readiness checklist</a>, and if you're comparing options, our rundown of the <a href="/best-ai-seo-tools">best AI SEO tools</a> and primer on <a href="/what-is-ai-seo">what AI SEO actually is</a> are good next reads.</p>
+    <p><a href="/sage-ai-agent-for-seo">SAGE</a>, our AI SEO agent, runs the measurable parts of this loop for you: AI Overview gap analysis, the technical checks that make pages retrievable, and the on-page fixes that make a page more likely to be cited — across your whole client roster, on schedule. <a href="/scribe-ai-content-agent">SCRIBE</a>, our content agent, produces the answer-first, evidence-backed pages the engines actually quote while holding each client's brand voice. Both are set up and run for you from <a href="/pricing">$499/mo</a> — no tool for your team to learn. The quickest way to see where you stand is to run your own prompt set from the section above; our free <a href="/seo-automation-checklist">readiness checklist</a> is a good warm-up.</p>
 
     <h2>Common questions</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <h3>What is generative engine optimization (GEO)?</h3>
-        <p>GEO is the practice of making a page more likely to be used and cited inside AI-generated answers — the summaries from Google AI Overviews, ChatGPT, Gemini and Perplexity. It overlaps heavily with SEO: the same crawlable, authoritative, well-structured content that ranks tends to get cited, but GEO adds an extra focus on being easy for a model to extract and quote.</p>
-      </div>
-      <div class="faq-item">
         <h3>Is GEO different from SEO and AEO?</h3>
-        <p>They describe overlapping work more than separate disciplines. Google says optimizing for its AI features is "still SEO," with no special technical requirements beyond standard best practices. The practical difference is emphasis: GEO cares about being quoted <em>inside</em> an answer, so it leans harder on clear structure, direct answers, cited evidence and third-party authority.</p>
+        <p>They describe overlapping work more than separate disciplines. Google says optimizing for its AI features is "still SEO" — the same crawlable, useful, well-structured content, with no special files or schema required on its side. The practical difference is emphasis: GEO cares about being quoted <em>inside</em> an answer, so it leans harder on clear structure, direct answers, cited evidence and third-party authority.</p>
       </div>
       <div class="faq-item">
         <h3>Can an agency guarantee a client will be cited by ChatGPT or AI Overviews?</h3>
