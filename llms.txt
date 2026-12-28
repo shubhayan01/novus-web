@@ -32,6 +32,7 @@ Novus Automation offers three AI agents, available on month-to-month agency subs
 
 ## Blog
 - [Blog index](https://www.itsnovus.com/blog)
+- [Generative engine optimization for agencies](https://www.itsnovus.com/blog/generative-engine-optimization-for-agencies)
 - [AI agents for SEO](https://www.itsnovus.com/blog/ai-agents-for-seo)
 - [SEO automation guide](https://www.itsnovus.com/blog/seo-automation-guide)
 - [How agencies scale without adding headcount](https://www.itsnovus.com/blog/how-agencies-scale-without-adding-headcount)
